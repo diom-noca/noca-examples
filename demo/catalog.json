@@ -57,7 +57,7 @@
   },
   {
     "title": "Answer support questions and open a ticket",
-    "demo": "",
+    "demo": "https://app.noca.ai/chat/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b821c1788723bdb55c436b77fbd1b42ba5cdcbe7526035678690317de350f4fc7d39baa2b668346867c8434",
     "github": "https://github.com/diom-noca/ai-chatbot-demo",
     "product": "https://noca.ai/prompt-to-bot/",
     "product_name": "Prompt to Bot"

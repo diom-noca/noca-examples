@@ -40,7 +40,7 @@ This catalog has no build prompt. Each linked repository has its own prompt.
 | Build a vendor intake form with a signature | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397fe7b760b542c6c0110de6e581fcad4ccfb2b65) | [ai-form-builder-demo](https://github.com/diom-noca/ai-form-builder-demo) | [AI Form Builder](https://noca.ai/ai-form-builder/) |
 | Call a public REST API in batches of 3 | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397f87a740b542c6c0110de6e581fcad4ccab7b67) | [integration-platform-demo](https://github.com/diom-noca/integration-platform-demo) | [Integration Platform](https://noca.ai/integration-automation/) |
 | Start a three-step order flow from a webhook | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1f975270b542c6c0110de6e581fcad4c9ab7434) | [workflow-automation-demo](https://github.com/diom-noca/workflow-automation-demo) | [Prompt to Flow](https://noca.ai/prompt-to-flow/) |
-| Answer support questions and open a ticket | Not published yet | [ai-chatbot-demo](https://github.com/diom-noca/ai-chatbot-demo) | [Prompt to Bot](https://noca.ai/prompt-to-bot/) |
+| Answer support questions and open a ticket | [Open](https://app.noca.ai/chat/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b821c1788723bdb55c436b77fbd1b42ba5cdcbe7526035678690317de350f4fc7d39baa2b668346867c8434) | [ai-chatbot-demo](https://github.com/diom-noca/ai-chatbot-demo) | [Prompt to Bot](https://noca.ai/prompt-to-bot/) |
 | Read a purchase-order PDF into a structured record | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a) | [ai-agent-builder-demo](https://github.com/diom-noca/ai-agent-builder-demo) | [Prompt to Worker](https://noca.ai/prompt-to-worker/) |
 
 ## How it works
@@ -59,7 +59,7 @@ Open the live app link in the table. Use the GitHub link for the prompt and the 
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, and the chatbot. The chatbot does not have a public view URL yet.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, and the chatbot.
 
 ### How do I add a demo?
 
