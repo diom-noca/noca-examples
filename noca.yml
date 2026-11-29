@@ -37,9 +37,9 @@ related:
     url: https://noca.ai/compare/
 faqs:
   - q: What is this repository?
-    a: It is the index of public Noca demos. It does not build an app. Each row links a product page, a GitHub repo, and a live app.
+    a: It is the index of public Noca demos. It does not build an app. Each row links a live app, an example page, a GitHub repo, and a product page.
   - q: How do I try a demo?
-    a: Open the live app link in the table. Use the GitHub link for the prompt and the README. The companies in those demos are fictional.
+    a: Open the live app link in the table. Use the example page for the FAQ, or the GitHub link for the prompt. The companies in those demos are fictional.
   - q: Which demos are listed?
     a: Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, and the chatbot.
   - q: How do I add a demo?

@@ -148,15 +148,20 @@ def page(data: dict, *, faq_only: bool) -> str:
         for item in json.loads(catalog_path.read_text()):
             demo = item.get("demo") or ""
             demo_cell = f'<a href="{html.escape(demo)}">Open</a>' if demo else "Not published yet"
+            pages = item.get("pages") or ""
+            if not pages and item.get("github", "").startswith("https://github.com/diom-noca/"):
+                pages = "https://diom-noca.github.io/" + item["github"].rstrip("/").split("/")[-1] + "/"
+            pages_cell = f'<a href="{html.escape(pages)}">Page</a>' if pages else ""
             rows.append(
                 "<tr>"
                 f"<td>{html.escape(item['title'])}</td>"
                 f"<td>{demo_cell}</td>"
+                f"<td>{pages_cell}</td>"
                 f"<td><a href=\"{html.escape(item['github'])}\">GitHub</a></td>"
                 f"<td><a href=\"{html.escape(item['product'])}\">{html.escape(item['product_name'])}</a></td>"
                 "</tr>"
             )
-        catalog_html = "<h2>Demos</h2><table><thead><tr><th>Demo</th><th>Live app</th><th>GitHub</th><th>Product</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>"
+        catalog_html = "<h2>Demos</h2><table><thead><tr><th>Demo</th><th>Live app</th><th>Example page</th><th>GitHub</th><th>Product</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>"
     body = f"""
 <main>
   <p class="eyebrow">Noca demo</p>
