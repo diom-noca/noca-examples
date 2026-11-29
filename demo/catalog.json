@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Generate a service quote PDF from a Word template",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91393f826700b562b6f041e8b375d4e9d869bff2e66",
+    "github": "https://github.com/diom-noca/document-generation-demo",
+    "product": "https://noca.ai/document-generation/",
+    "product_name": "Document Generation"
+  },
+  {
+    "title": "Build a vendor document review app from a prompt",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61",
+    "github": "https://github.com/diom-noca/ai-app-builder-demo",
+    "product": "https://noca.ai/prompt-to-app/",
+    "product_name": "Prompt to App"
+  },
+  {
+    "title": "Refine a new-hire equipment app in four prompts",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91394fe70750b542c6c0110de6e581fcad599af2e62",
+    "github": "https://github.com/diom-noca/vibe-coding-demo",
+    "product": "https://noca.ai/vibe-coding/",
+    "product_name": "Vibe Coding"
+  },
+  {
+    "title": "Build a customer onboarding admin panel from a prompt",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397af25220b542c6c0110de6e581fcad4cefc2961",
+    "github": "https://github.com/diom-noca/internal-tool-builder-demo",
+    "product": "https://noca.ai/internal-tool-builder/",
+    "product_name": "Internal Tool Builder"
+  },
+  {
+    "title": "Route purchase-order approvals by amount",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397a5767702562e6b0e108b350d1ecbd1cbfb2f34/requests",
+    "github": "https://github.com/diom-noca/approval-workflow-demo",
+    "product": "https://noca.ai/approval-workflow/",
+    "product_name": "Approval Workflow"
+  },
+  {
+    "title": "Build a vendor intake form with a signature",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397fe7b760b542c6c0110de6e581fcad4ccfb2b65",
+    "github": "https://github.com/diom-noca/ai-form-builder-demo",
+    "product": "https://noca.ai/ai-form-builder/",
+    "product_name": "AI Form Builder"
+  },
+  {
+    "title": "Call a public REST API in batches of 3",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397f87a740b542c6c0110de6e581fcad4ccab7b67",
+    "github": "https://github.com/diom-noca/integration-platform-demo",
+    "product": "https://noca.ai/integration-automation/",
+    "product_name": "Integration Platform"
+  },
+  {
+    "title": "Start a three-step order flow from a webhook",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1f975270b542c6c0110de6e581fcad4c9ab7434",
+    "github": "https://github.com/diom-noca/workflow-automation-demo",
+    "product": "https://noca.ai/prompt-to-flow/",
+    "product_name": "Prompt to Flow"
+  },
+  {
+    "title": "Read a purchase-order PDF into a structured record",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a",
+    "github": "https://github.com/diom-noca/ai-agent-builder-demo",
+    "product": "https://noca.ai/prompt-to-worker/",
+    "product_name": "Prompt to Worker"
+  }
+]

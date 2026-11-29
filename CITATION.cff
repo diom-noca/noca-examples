@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Index of Noca demo repositories"
+message: "If you cite this catalog, please use the metadata below."
+type: software
+authors:
+  - name: Noca
+    website: "https://noca.ai/"
+repository-code: "https://github.com/diom-noca/noca-examples"
+url: "https://noca.ai/platform-overview/"
+license: MIT
+version: 0.1.0
+date-released: 2026-11-29

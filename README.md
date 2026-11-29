@@ -1,0 +1,87 @@
+# Index of Noca demo repositories
+
+The [platform overview](https://noca.ai/platform-overview/) is the product these demos belong to. This repository is the catalog of the public demos, with a live app, a GitHub repo, and a product page for each one.
+
+## What the demo does
+
+It lists the demos that already have a public Noca view URL. Open a live app to try it. Open the matching GitHub repo for the prompt. This catalog does not build an app and it does not call Noca.
+
+## Flow
+
+```mermaid
+flowchart LR
+  index[This catalog] --> app[Live Noca app]
+  index --> repo[GitHub repo]
+  repo --> product[noca.ai product page]
+```
+
+## Quick start
+
+1. Pick a row in the table below.
+2. Open the live app.
+3. Open the GitHub repo if you want the prompt.
+4. Create a free Noca account if you need one: [sign up](https://app.noca.ai/signup?utm_source=github&utm_medium=referral&utm_campaign=noca-examples).
+
+## The exact prompt
+
+```text
+This catalog has no build prompt. Each linked repository has its own prompt.
+```
+
+## Demos
+
+| Demo | Live app | GitHub | Product |
+|---|---|---|---|
+| Generate a service quote PDF from a Word template | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91393f826700b562b6f041e8b375d4e9d869bff2e66) | [document-generation-demo](https://github.com/diom-noca/document-generation-demo) | [Document Generation](https://noca.ai/document-generation/) |
+| Build a vendor document review app from a prompt | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61) | [ai-app-builder-demo](https://github.com/diom-noca/ai-app-builder-demo) | [Prompt to App](https://noca.ai/prompt-to-app/) |
+| Refine a new-hire equipment app in four prompts | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91394fe70750b542c6c0110de6e581fcad599af2e62) | [vibe-coding-demo](https://github.com/diom-noca/vibe-coding-demo) | [Vibe Coding](https://noca.ai/vibe-coding/) |
+| Build a customer onboarding admin panel from a prompt | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397af25220b542c6c0110de6e581fcad4cefc2961) | [internal-tool-builder-demo](https://github.com/diom-noca/internal-tool-builder-demo) | [Internal Tool Builder](https://noca.ai/internal-tool-builder/) |
+| Route purchase-order approvals by amount | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397a5767702562e6b0e108b350d1ecbd1cbfb2f34/requests) | [approval-workflow-demo](https://github.com/diom-noca/approval-workflow-demo) | [Approval Workflow](https://noca.ai/approval-workflow/) |
+| Build a vendor intake form with a signature | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397fe7b760b542c6c0110de6e581fcad4ccfb2b65) | [ai-form-builder-demo](https://github.com/diom-noca/ai-form-builder-demo) | [AI Form Builder](https://noca.ai/ai-form-builder/) |
+| Call a public REST API in batches of 3 | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397f87a740b542c6c0110de6e581fcad4ccab7b67) | [integration-platform-demo](https://github.com/diom-noca/integration-platform-demo) | [Integration Platform](https://noca.ai/integration-automation/) |
+| Start a three-step order flow from a webhook | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1f975270b542c6c0110de6e581fcad4c9ab7434) | [workflow-automation-demo](https://github.com/diom-noca/workflow-automation-demo) | [Prompt to Flow](https://noca.ai/prompt-to-flow/) |
+| Read a purchase-order PDF into a structured record | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a) | [ai-agent-builder-demo](https://github.com/diom-noca/ai-agent-builder-demo) | [Prompt to Worker](https://noca.ai/prompt-to-worker/) |
+
+## How it works
+
+Each demo repo was built in Noca from its own prompt and published as a view link. This file only points at those links. Add a row when a new demo has a public view URL. Do not list a preview URL that requires a sign-in.
+
+## FAQ
+
+### What is this repository?
+
+It is the index of public Noca demos. It does not build an app. Each row links a product page, a GitHub repo, and a live app.
+
+### How do I try a demo?
+
+Open the live app link in the table. Use the GitHub link for the prompt and the README. The companies in those demos are fictional.
+
+### Which demos are listed?
+
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, and the agent builder.
+
+### How do I add a demo?
+
+Add a row only after the demo has a public view URL that loads without a sign-in. Also link its GitHub repo and its noca.ai product page.
+
+### Why is there no build prompt?
+
+This catalog has no build prompt. Each linked repository has its own prompt.
+
+### Why is there no MCP URL?
+
+A Noca MCP URL is private to one workspace. This index links published apps and repositories only.
+
+## Related Noca products
+
+- [Platform overview](https://noca.ai/platform-overview/)
+- [Noca Apps (Prompt to App)](https://noca.ai/prompt-to-app/)
+- [Noca Flows (Prompt to Flow)](https://noca.ai/prompt-to-flow/)
+- [Document Generation](https://noca.ai/document-generation/)
+- Solution: [All solutions](https://noca.ai/solutions/)
+- Customer story: [All customer stories](https://noca.ai/customers/)
+- Comparison: [Compare Noca](https://noca.ai/compare/)
+
+## About Noca
+
+Noca is an AI business automation platform that combines apps, forms, document generation, e-signatures, workflows, AI agents and 60+ enterprise integrations (Salesforce, NetSuite, SAP, Priority, HubSpot, monday.com and more). Teams build with natural-language prompts and run their processes from ChatGPT, Claude and Grok through the Noca MCP Server.

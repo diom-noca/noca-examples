@@ -1,0 +1,7 @@
+# Index of Noca demo repositories
+
+A catalog of the public Noca demos, with each product page, GitHub repo, and live app.
+
+Product: https://noca.ai/platform-overview/
+Source: https://github.com/diom-noca/noca-examples
+Organization: https://noca.ai/llms.txt

@@ -1,0 +1,50 @@
+repo: noca-examples
+title: Index of Noca demo repositories
+github: https://github.com/diom-noca/noca-examples
+pages: https://diom-noca.github.io/noca-examples/
+one_liner: A catalog of the public Noca demos, with each product page, GitHub repo, and live app.
+product: Platform overview
+product_url: https://noca.ai/platform-overview/
+demo_url:
+signup_url: https://app.noca.ai/signup
+signup_utm: utm_source=github&utm_medium=referral&utm_campaign=noca-examples
+pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=noca-examples
+sample_href:
+topics:
+  - noca
+  - demos
+  - no-code
+  - workflow-automation
+  - ai-app-builder
+related:
+  products:
+    - name: Platform overview
+      url: https://noca.ai/platform-overview/
+    - name: Noca Apps (Prompt to App)
+      url: https://noca.ai/prompt-to-app/
+    - name: Noca Flows (Prompt to Flow)
+      url: https://noca.ai/prompt-to-flow/
+    - name: Document Generation
+      url: https://noca.ai/document-generation/
+  solution:
+    name: All solutions
+    url: https://noca.ai/solutions/
+  customer:
+    name: All customer stories
+    url: https://noca.ai/customers/
+  comparison:
+    name: Compare Noca
+    url: https://noca.ai/compare/
+faqs:
+  - q: What is this repository?
+    a: It is the index of public Noca demos. It does not build an app. Each row links a product page, a GitHub repo, and a live app.
+  - q: How do I try a demo?
+    a: Open the live app link in the table. Use the GitHub link for the prompt and the README. The companies in those demos are fictional.
+  - q: Which demos are listed?
+    a: Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, and the agent builder.
+  - q: How do I add a demo?
+    a: Add a row only after the demo has a public view URL that loads without a sign-in. Also link its GitHub repo and its noca.ai product page.
+  - q: Why is there no build prompt?
+    a: This catalog has no build prompt. Each linked repository has its own prompt.
+  - q: Why is there no MCP URL?
+    a: A Noca MCP URL is private to one workspace. This index links published apps and repositories only.
