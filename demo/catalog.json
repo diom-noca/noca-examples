@@ -56,6 +56,13 @@
     "product_name": "Prompt to Flow"
   },
   {
+    "title": "Answer support questions and open a ticket",
+    "demo": "",
+    "github": "https://github.com/diom-noca/ai-chatbot-demo",
+    "product": "https://noca.ai/prompt-to-bot/",
+    "product_name": "Prompt to Bot"
+  },
+  {
     "title": "Read a purchase-order PDF into a structured record",
     "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a",
     "github": "https://github.com/diom-noca/ai-agent-builder-demo",

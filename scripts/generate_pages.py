@@ -146,10 +146,12 @@ def page(data: dict, *, faq_only: bool) -> str:
     if catalog_path.exists() and not faq_only:
         rows = []
         for item in json.loads(catalog_path.read_text()):
+            demo = item.get("demo") or ""
+            demo_cell = f'<a href="{html.escape(demo)}">Open</a>' if demo else "Not published yet"
             rows.append(
                 "<tr>"
                 f"<td>{html.escape(item['title'])}</td>"
-                f"<td><a href=\"{html.escape(item['demo'])}\">Open</a></td>"
+                f"<td>{demo_cell}</td>"
                 f"<td><a href=\"{html.escape(item['github'])}\">GitHub</a></td>"
                 f"<td><a href=\"{html.escape(item['product'])}\">{html.escape(item['product_name'])}</a></td>"
                 "</tr>"
