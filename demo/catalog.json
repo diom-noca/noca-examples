@@ -292,6 +292,7 @@
   {
     "title": "Play a fictional support call and download the record",
     "demo": "",
+    "demo_label": "n/a",
     "github": "https://github.com/diom-noca/ai-voice-agent-demo",
     "product": "https://noca.ai/ai-voice-agent/",
     "product_name": "AI Voice Agent",

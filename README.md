@@ -63,7 +63,7 @@ The list is grouped by category.
 | Demo | Live app | Example page | GitHub | Product |
 |---|---|---|---|---|
 | Answer support questions and open a ticket | [Open](https://app.noca.ai/chat/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b821c1788723bdb55c436b77fbd1b42ba5cdcbe7526035678690317de350f4fc7d39baa2b668346867c8434) | [Page](https://diom-noca.github.io/ai-chatbot-demo/) | [ai-chatbot-demo](https://github.com/diom-noca/ai-chatbot-demo) | [Prompt to Bot](https://noca.ai/prompt-to-bot/) |
-| Play a fictional support call and download the record | Not published yet | [Page](https://diom-noca.github.io/ai-voice-agent-demo/) | [ai-voice-agent-demo](https://github.com/diom-noca/ai-voice-agent-demo) | [AI Voice Agent](https://noca.ai/ai-voice-agent/) |
+| Play a fictional support call and download the record | n/a | [Page](https://diom-noca.github.io/ai-voice-agent-demo/) | [ai-voice-agent-demo](https://github.com/diom-noca/ai-voice-agent-demo) | [AI Voice Agent](https://noca.ai/ai-voice-agent/) |
 | Read a purchase-order PDF into a structured record | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a) | [Page](https://diom-noca.github.io/ai-agent-builder-demo/) | [ai-agent-builder-demo](https://github.com/diom-noca/ai-agent-builder-demo) | [Prompt to Worker](https://noca.ai/prompt-to-worker/) |
 
 ### Integrations
@@ -132,7 +132,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, the MCP server package, seventy use cases, and the voice agent. Each template has its own row. All eight templates have public pages. The MCP server package and the use cases repo have no single public page. The voice agent demo does not have a public view URL yet.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, the MCP server package, seventy use cases, and the voice agent. Each template has its own row. All eight templates have public pages. The MCP server package and the use cases repo have no single public page. The voice agent has no public demo.
 
 ### Why is there no build prompt?
 
