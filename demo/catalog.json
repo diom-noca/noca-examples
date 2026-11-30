@@ -78,7 +78,7 @@
   },
   {
     "title": "Show a sample Salesforce opportunity list",
-    "demo": "",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea915c0ad7a220b542c6c0110de6e581fcad7cffc7f33",
     "github": "https://github.com/diom-noca/salesforce-demo",
     "product": "https://noca.ai/integrations/salesforce/",
     "product_name": "Salesforce"
