@@ -94,7 +94,7 @@ The list is grouped by category.
 
 | Demo | Live app | Example page | GitHub | Product |
 |---|---|---|---|---|
-| Connect Claude, ChatGPT and Grok to Noca | No public page | [Page](https://diom-noca.github.io/noca-mcp-server/) | [noca-mcp-server](https://github.com/diom-noca/noca-mcp-server) | [MCP Server](https://noca.ai/mcp/) |
+| Connect Claude, ChatGPT and Grok to Noca | n/a | [Page](https://diom-noca.github.io/noca-mcp-server/) | [noca-mcp-server](https://github.com/diom-noca/noca-mcp-server) | [MCP Server](https://noca.ai/mcp/) |
 
 ### Templates
 

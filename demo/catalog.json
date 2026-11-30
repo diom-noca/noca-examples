@@ -274,6 +274,7 @@
   {
     "title": "Connect Claude, ChatGPT and Grok to Noca",
     "demo": "",
+    "demo_label": "n/a",
     "github": "https://github.com/diom-noca/noca-mcp-server",
     "product": "https://noca.ai/mcp/",
     "product_name": "MCP Server",

@@ -152,7 +152,12 @@ def page(data: dict, *, faq_only: bool) -> str:
                 grouped[category] = []
                 groups.append(category)
             demo = item.get("demo") or ""
-            demo_cell = f'<a href="{html.escape(demo)}">Open</a>' if demo else "Not published yet"
+            if demo:
+                demo_cell = f'<a href="{html.escape(demo)}">Open</a>'
+            elif item.get("demo_label"):
+                demo_cell = html.escape(item["demo_label"])
+            else:
+                demo_cell = "Not published yet"
             pages = item.get("pages") or ""
             if not pages and item.get("github", "").startswith("https://github.com/diom-noca/"):
                 pages = "https://diom-noca.github.io/" + item["github"].rstrip("/").split("/")[-1] + "/"
