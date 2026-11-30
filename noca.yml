@@ -41,7 +41,7 @@ faqs:
   - q: How do I try a demo?
     a: Open the live app link in the table. Use the example page for the FAQ, or the GitHub link for the prompt. The companies in those demos are fictional.
   - q: Which demos are listed?
-    a: Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, and e-signature.
+    a: Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, and monday.com. The monday.com demo does not have a public view URL yet.
   - q: How do I add a demo?
     a: Add a row only after the demo has a public view URL that loads without a sign-in. Also link its GitHub repo and its noca.ai product page.
   - q: Why is there no build prompt?
