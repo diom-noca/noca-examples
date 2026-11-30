@@ -160,6 +160,54 @@
     "category": "Integrations"
   },
   {
+    "title": "Build a fictional quote with discount approval",
+    "demo": "",
+    "github": "https://github.com/diom-noca/quote-to-cash-demo",
+    "product": "https://noca.ai/solutions/quote-to-cash/",
+    "product_name": "Quote-to-cash",
+    "category": "Solutions"
+  },
+  {
+    "title": "Build a fictional invoice with an approval status",
+    "demo": "",
+    "github": "https://github.com/diom-noca/invoice-automation-demo",
+    "product": "https://noca.ai/solutions/invoice-automation/",
+    "product_name": "Invoice automation",
+    "category": "Solutions"
+  },
+  {
+    "title": "Build a fictional new-hire onboarding page",
+    "demo": "",
+    "github": "https://github.com/diom-noca/employee-onboarding-demo",
+    "product": "https://noca.ai/solutions/employee-onboarding/",
+    "product_name": "Employee onboarding",
+    "category": "Solutions"
+  },
+  {
+    "title": "Build a fictional vendor onboarding page",
+    "demo": "",
+    "github": "https://github.com/diom-noca/vendor-onboarding-demo",
+    "product": "https://noca.ai/solutions/vendor-onboarding/",
+    "product_name": "Vendor onboarding",
+    "category": "Solutions"
+  },
+  {
+    "title": "Build a fictional services agreement page",
+    "demo": "",
+    "github": "https://github.com/diom-noca/contract-automation-demo",
+    "product": "https://noca.ai/solutions/contract-automation/",
+    "product_name": "Contract automation",
+    "category": "Solutions"
+  },
+  {
+    "title": "Build a fictional customer onboarding page",
+    "demo": "",
+    "github": "https://github.com/diom-noca/customer-onboarding-demo",
+    "product": "https://noca.ai/solutions/customer-onboarding/",
+    "product_name": "Customer onboarding",
+    "category": "Solutions"
+  },
+  {
     "title": "Four templates: invoice, purchase order, NDA, leave request",
     "demo": "",
     "github": "https://github.com/diom-noca/noca-templates",

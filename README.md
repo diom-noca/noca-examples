@@ -6,7 +6,7 @@ The [platform overview](https://noca.ai/platform-overview/) is the product these
 
 ## What the demo does
 
-It lists the public demos in six categories: Apps, Documents, Workflows, AI, Integrations, and Templates. Open a live app to try it. Open the matching GitHub repo for the prompt. This catalog does not build an app and it does not call Noca.
+It lists the public demos in seven categories: Apps, Documents, Workflows, AI, Integrations, Solutions, and Templates. Open a live app to try it. Open the matching GitHub repo for the prompt. This catalog does not build an app and it does not call Noca.
 
 ## Flow
 
@@ -79,6 +79,17 @@ The list is grouped by category.
 | Show a sample SAP Business One order list | Not published yet | [Page](https://diom-noca.github.io/sap-demo/) | [sap-demo](https://github.com/diom-noca/sap-demo) | [SAP Business One](https://noca.ai/integrations/sap-business-one/) |
 | Show a sample monday.com vendor board | Not published yet | [Page](https://diom-noca.github.io/monday-demo/) | [monday-demo](https://github.com/diom-noca/monday-demo) | [monday.com](https://noca.ai/integrations/monday/) |
 
+### Solutions
+
+| Demo | Live app | Example page | GitHub | Product |
+|---|---|---|---|---|
+| Build a fictional quote with discount approval | Not published yet | [Page](https://diom-noca.github.io/quote-to-cash-demo/) | [quote-to-cash-demo](https://github.com/diom-noca/quote-to-cash-demo) | [Quote-to-cash](https://noca.ai/solutions/quote-to-cash/) |
+| Build a fictional invoice with an approval status | Not published yet | [Page](https://diom-noca.github.io/invoice-automation-demo/) | [invoice-automation-demo](https://github.com/diom-noca/invoice-automation-demo) | [Invoice automation](https://noca.ai/solutions/invoice-automation/) |
+| Build a fictional new-hire onboarding page | Not published yet | [Page](https://diom-noca.github.io/employee-onboarding-demo/) | [employee-onboarding-demo](https://github.com/diom-noca/employee-onboarding-demo) | [Employee onboarding](https://noca.ai/solutions/employee-onboarding/) |
+| Build a fictional vendor onboarding page | Not published yet | [Page](https://diom-noca.github.io/vendor-onboarding-demo/) | [vendor-onboarding-demo](https://github.com/diom-noca/vendor-onboarding-demo) | [Vendor onboarding](https://noca.ai/solutions/vendor-onboarding/) |
+| Build a fictional services agreement page | Not published yet | [Page](https://diom-noca.github.io/contract-automation-demo/) | [contract-automation-demo](https://github.com/diom-noca/contract-automation-demo) | [Contract automation](https://noca.ai/solutions/contract-automation/) |
+| Build a fictional customer onboarding page | Not published yet | [Page](https://diom-noca.github.io/customer-onboarding-demo/) | [customer-onboarding-demo](https://github.com/diom-noca/customer-onboarding-demo) | [Customer onboarding](https://noca.ai/solutions/customer-onboarding/) |
+
 ### Templates
 
 | Demo | Live app | Example page | GitHub | Product |
@@ -101,7 +112,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, and four templates. SAP Business One, monday.com, and the templates repo do not have a public view URL yet.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, four templates, and six solutions. SAP Business One, monday.com, the six solution demos, and the templates repo do not have a public view URL yet.
 
 ### Why is there no build prompt?
 
