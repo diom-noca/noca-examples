@@ -88,7 +88,7 @@ The list is grouped by category.
 | Build a fictional new-hire onboarding page | [Open](https://app.noca.ai/s/LVQCwyy) | [Page](https://diom-noca.github.io/employee-onboarding-demo/) | [employee-onboarding-demo](https://github.com/diom-noca/employee-onboarding-demo) | [Employee onboarding](https://noca.ai/solutions/employee-onboarding/) |
 | Build a fictional vendor onboarding page | [Open](https://app.noca.ai/s/DObClgg) | [Page](https://diom-noca.github.io/vendor-onboarding-demo/) | [vendor-onboarding-demo](https://github.com/diom-noca/vendor-onboarding-demo) | [Vendor onboarding](https://noca.ai/solutions/vendor-onboarding/) |
 | Build a fictional services agreement page | [Open](https://app.noca.ai/s/jHXPSUE) | [Page](https://diom-noca.github.io/contract-automation-demo/) | [contract-automation-demo](https://github.com/diom-noca/contract-automation-demo) | [Contract automation](https://noca.ai/solutions/contract-automation/) |
-| Build a fictional customer onboarding page | Not published yet | [Page](https://diom-noca.github.io/customer-onboarding-demo/) | [customer-onboarding-demo](https://github.com/diom-noca/customer-onboarding-demo) | [Customer onboarding](https://noca.ai/solutions/customer-onboarding/) |
+| Build a fictional customer onboarding page | [Open](https://app.noca.ai/s/7I2RnCL) | [Page](https://diom-noca.github.io/customer-onboarding-demo/) | [customer-onboarding-demo](https://github.com/diom-noca/customer-onboarding-demo) | [Customer onboarding](https://noca.ai/solutions/customer-onboarding/) |
 
 ### MCP
 
@@ -118,7 +118,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, and the MCP server package. Customer onboarding and the templates repo do not have a public view URL yet. The MCP server package has no public page.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, and the MCP server package. The templates repo does not have a public view URL yet. The MCP server package has no public page.
 
 ### Why is there no build prompt?
 
