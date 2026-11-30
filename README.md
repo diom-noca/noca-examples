@@ -10,33 +10,6 @@ Noca is an AI business automation platform. Teams build apps, forms, documents, 
 
 A typical process is: collect data in a form or app, generate a document, collect a signature, route an approval, and write the result to a CRM or ERP. The demos below show one step of that process with mock data.
 
-## Documentation index
-
-| Topic | Product docs | GitHub |
-|---|---|---|
-| Platform | [Platform overview](https://noca.ai/platform-overview/) | [noca-examples](https://github.com/diom-noca/noca-examples) |
-| Apps | [Noca Apps](https://noca.ai/prompt-to-app/) | [ai-app-builder-demo](https://github.com/diom-noca/ai-app-builder-demo) |
-| Forms | [AI Form Builder](https://noca.ai/ai-form-builder/) | [ai-form-builder-demo](https://github.com/diom-noca/ai-form-builder-demo) |
-| Documents | [Document Generation](https://noca.ai/document-generation/) | [document-generation-demo](https://github.com/diom-noca/document-generation-demo) |
-| Templates | [Templates](https://noca.ai/templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) |
-| E-signature | [E-Signature](https://noca.ai/e-signature/) | [e-signature-demo](https://github.com/diom-noca/e-signature-demo) |
-| Digital signature | [Digital Signatures](https://noca.ai/digital-signature/) | [digital-signature-demo](https://github.com/diom-noca/digital-signature-demo) |
-| Workflows | [Noca Flows](https://noca.ai/prompt-to-flow/) | [workflow-automation-demo](https://github.com/diom-noca/workflow-automation-demo) |
-| Approvals | [Approval Workflow](https://noca.ai/approval-workflow/) | [approval-workflow-demo](https://github.com/diom-noca/approval-workflow-demo) |
-| Integrations | [All integrations](https://noca.ai/integrations/) | See the Integrations rows below |
-| Solutions | [All solutions](https://noca.ai/solutions/) | See the Solutions rows below |
-| AI workers | [Noca Workers](https://noca.ai/prompt-to-worker/) | [ai-agent-builder-demo](https://github.com/diom-noca/ai-agent-builder-demo) |
-| Chatbots | [Noca Bots](https://noca.ai/prompt-to-bot/) | [ai-chatbot-demo](https://github.com/diom-noca/ai-chatbot-demo) |
-| Voice | [AI Voice Agent](https://noca.ai/ai-voice-agent/) | [ai-voice-agent-demo](https://github.com/diom-noca/ai-voice-agent-demo) |
-| MCP | [Noca MCP Server](https://noca.ai/mcp/) | [noca-mcp-server](https://github.com/diom-noca/noca-mcp-server) |
-| Use cases | [Use cases](https://noca.ai/use-cases/) | [noca-use-cases](https://github.com/diom-noca/noca-use-cases) |
-| Customers | [Customer stories](https://noca.ai/customers/) | |
-| Comparisons | [Compare Noca](https://noca.ai/compare/) | |
-| Glossary | [Glossary](https://noca.ai/glossary/) | |
-| Support | [Help Center](https://support.noca.ai/) | |
-| Videos | [Video library](https://noca.ai/videos/) | |
-| Machine-readable index | [llms.txt](https://noca.ai/llms.txt) | |
-
 ## What the demo does
 
 The tables below list the public demos in nine categories: Apps, Documents, Workflows, AI, Integrations, Solutions, Templates, MCP, and Use cases. Open a live app to try it. Open the matching GitHub repo for the prompt.
@@ -202,6 +175,33 @@ This catalog has no build prompt. Each linked repository has its own prompt.
 ### Why is there no MCP URL?
 
 A Noca MCP URL is private to one workspace. This index links published apps and repositories only.
+
+## Documentation index
+
+| Topic | Product docs | GitHub |
+|---|---|---|
+| Platform | [Platform overview](https://noca.ai/platform-overview/) | [noca-examples](https://github.com/diom-noca/noca-examples) |
+| Apps | [Noca Apps](https://noca.ai/prompt-to-app/) | [ai-app-builder-demo](https://github.com/diom-noca/ai-app-builder-demo) |
+| Forms | [AI Form Builder](https://noca.ai/ai-form-builder/) | [ai-form-builder-demo](https://github.com/diom-noca/ai-form-builder-demo) |
+| Documents | [Document Generation](https://noca.ai/document-generation/) | [document-generation-demo](https://github.com/diom-noca/document-generation-demo) |
+| Templates | [Templates](https://noca.ai/templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) |
+| E-signature | [E-Signature](https://noca.ai/e-signature/) | [e-signature-demo](https://github.com/diom-noca/e-signature-demo) |
+| Digital signature | [Digital Signatures](https://noca.ai/digital-signature/) | [digital-signature-demo](https://github.com/diom-noca/digital-signature-demo) |
+| Workflows | [Noca Flows](https://noca.ai/prompt-to-flow/) | [workflow-automation-demo](https://github.com/diom-noca/workflow-automation-demo) |
+| Approvals | [Approval Workflow](https://noca.ai/approval-workflow/) | [approval-workflow-demo](https://github.com/diom-noca/approval-workflow-demo) |
+| Integrations | [All integrations](https://noca.ai/integrations/) | See the Integrations rows above |
+| Solutions | [All solutions](https://noca.ai/solutions/) | See the Solutions rows above |
+| AI workers | [Noca Workers](https://noca.ai/prompt-to-worker/) | [ai-agent-builder-demo](https://github.com/diom-noca/ai-agent-builder-demo) |
+| Chatbots | [Noca Bots](https://noca.ai/prompt-to-bot/) | [ai-chatbot-demo](https://github.com/diom-noca/ai-chatbot-demo) |
+| Voice | [AI Voice Agent](https://noca.ai/ai-voice-agent/) | [ai-voice-agent-demo](https://github.com/diom-noca/ai-voice-agent-demo) |
+| MCP | [Noca MCP Server](https://noca.ai/mcp/) | [noca-mcp-server](https://github.com/diom-noca/noca-mcp-server) |
+| Use cases | [Use cases](https://noca.ai/use-cases/) | [noca-use-cases](https://github.com/diom-noca/noca-use-cases) |
+| Customers | [Customer stories](https://noca.ai/customers/) | |
+| Comparisons | [Compare Noca](https://noca.ai/compare/) | |
+| Glossary | [Glossary](https://noca.ai/glossary/) | |
+| Support | [Help Center](https://support.noca.ai/) | |
+| Videos | [Video library](https://noca.ai/videos/) | |
+| Machine-readable index | [llms.txt](https://noca.ai/llms.txt) | |
 
 ## Related Noca products
 
