@@ -113,7 +113,7 @@ The list is grouped by category.
 | Vendor onboarding template | [Open](https://app.noca.ai/s/T7EcHEe) | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Vendor onboarding form](https://noca.ai/templates/vendor-onboarding-form/) |
 | Employee onboarding template | [Open](https://app.noca.ai/s/RrZ8hzK) | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Employee onboarding form](https://noca.ai/templates/employee-onboarding-form/) |
 | Expense report template | [Open](https://app.noca.ai/s/qK3qbDZ) | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Expense report form](https://noca.ai/templates/expense-report-form/) |
-| Sales quote template | Not published yet | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Sales quote template](https://noca.ai/templates/sales-quote-template/) |
+| Sales quote template | [Open](https://app.noca.ai/s/QuG0uzI) | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Sales quote template](https://noca.ai/templates/sales-quote-template/) |
 
 ## How it works
 
@@ -131,7 +131,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, the MCP server package, and seventy use cases. Each template has its own row. Invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, and expense report have public pages. The sales quote template does not have a public view URL yet. The MCP server package and the use cases repo have no single public page.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, the MCP server package, and seventy use cases. Each template has its own row. All eight templates have public pages. The MCP server package and the use cases repo have no single public page.
 
 ### Why is there no build prompt?
 
