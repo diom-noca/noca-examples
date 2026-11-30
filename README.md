@@ -6,7 +6,7 @@ The [platform overview](https://noca.ai/platform-overview/) is the product these
 
 ## What the demo does
 
-It lists the public demos in seven categories: Apps, Documents, Workflows, AI, Integrations, Solutions, and Templates. Open a live app to try it. Open the matching GitHub repo for the prompt. This catalog does not build an app and it does not call Noca.
+It lists the public demos in eight categories: Apps, Documents, Workflows, AI, Integrations, Solutions, Templates, and MCP. Open a live app to try it. Open the matching GitHub repo for the prompt. This catalog does not build an app and it does not call Noca.
 
 ## Flow
 
@@ -90,6 +90,12 @@ The list is grouped by category.
 | Build a fictional services agreement page | Not published yet | [Page](https://diom-noca.github.io/contract-automation-demo/) | [contract-automation-demo](https://github.com/diom-noca/contract-automation-demo) | [Contract automation](https://noca.ai/solutions/contract-automation/) |
 | Build a fictional customer onboarding page | Not published yet | [Page](https://diom-noca.github.io/customer-onboarding-demo/) | [customer-onboarding-demo](https://github.com/diom-noca/customer-onboarding-demo) | [Customer onboarding](https://noca.ai/solutions/customer-onboarding/) |
 
+### MCP
+
+| Demo | Live app | Example page | GitHub | Product |
+|---|---|---|---|---|
+| Connect Claude, ChatGPT and Grok to Noca | No public page | [Page](https://diom-noca.github.io/noca-mcp-server/) | [noca-mcp-server](https://github.com/diom-noca/noca-mcp-server) | [MCP Server](https://noca.ai/mcp/) |
+
 ### Templates
 
 | Demo | Live app | Example page | GitHub | Product |
@@ -112,7 +118,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, four templates, and six solutions. Invoice automation, employee onboarding, vendor onboarding, contract automation, customer onboarding, and the templates repo do not have a public view URL yet.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, four templates, six solutions, and the MCP server package. Invoice automation, employee onboarding, vendor onboarding, contract automation, customer onboarding, and the templates repo do not have a public view URL yet. The MCP server package has no public page.
 
 ### Why is there no build prompt?
 

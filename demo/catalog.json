@@ -214,5 +214,13 @@
     "product": "https://noca.ai/templates/",
     "product_name": "Templates",
     "category": "Templates"
+  },
+  {
+    "title": "Connect Claude, ChatGPT and Grok to Noca",
+    "demo": "",
+    "github": "https://github.com/diom-noca/noca-mcp-server",
+    "product": "https://noca.ai/mcp/",
+    "product_name": "MCP Server",
+    "category": "MCP"
   }
 ]
