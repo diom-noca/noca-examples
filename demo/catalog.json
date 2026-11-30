@@ -376,6 +376,86 @@
     "category": "Integrations"
   },
   {
+    "title": "Discord: update a message status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/discord-demo",
+    "product": "https://noca.ai/integrations/discord/",
+    "product_name": "Discord",
+    "category": "Integrations"
+  },
+  {
+    "title": "DocuSign: update an envelope status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/docusign-demo",
+    "product": "https://noca.ai/integrations/docusign/",
+    "product_name": "DocuSign",
+    "category": "Integrations"
+  },
+  {
+    "title": "Figma: update a file status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/figma-demo",
+    "product": "https://noca.ai/integrations/figma/",
+    "product_name": "Figma",
+    "category": "Integrations"
+  },
+  {
+    "title": "Firebase: update a record status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/firebase-demo",
+    "product": "https://noca.ai/integrations/firebase/",
+    "product_name": "Firebase",
+    "category": "Integrations"
+  },
+  {
+    "title": "Fireberry: update a record status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/fireberry-demo",
+    "product": "https://noca.ai/integrations/fireberry/",
+    "product_name": "Fireberry",
+    "category": "Integrations"
+  },
+  {
+    "title": "Firecrawl: update a page status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/firecrawl-demo",
+    "product": "https://noca.ai/integrations/firecrawl/",
+    "product_name": "Firecrawl",
+    "category": "Integrations"
+  },
+  {
+    "title": "FTP and SFTP: update a file status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/ftp-sftp-demo",
+    "product": "https://noca.ai/integrations/ftp-sftp/",
+    "product_name": "FTP and SFTP",
+    "category": "Integrations"
+  },
+  {
+    "title": "GitHub: update an issue status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/github-demo",
+    "product": "https://noca.ai/integrations/github/",
+    "product_name": "GitHub",
+    "category": "Integrations"
+  },
+  {
+    "title": "Glassix: update a conversation status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/glassix-demo",
+    "product": "https://noca.ai/integrations/glassix/",
+    "product_name": "Glassix",
+    "category": "Integrations"
+  },
+  {
+    "title": "GlobalSign: update a document status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/globalsign-demo",
+    "product": "https://noca.ai/integrations/globalsign/",
+    "product_name": "GlobalSign",
+    "category": "Integrations"
+  },
+  {
     "title": "Shopify: update an order status and download the record",
     "demo": "",
     "github": "https://github.com/diom-noca/shopify-demo",
