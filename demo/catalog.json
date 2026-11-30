@@ -70,6 +70,13 @@
     "product_name": "E-Signature"
   },
   {
+    "title": "Show a sample Salesforce opportunity list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/salesforce-demo",
+    "product": "https://noca.ai/integrations/salesforce/",
+    "product_name": "Salesforce"
+  },
+  {
     "title": "Show a sample monday.com vendor board",
     "demo": "",
     "github": "https://github.com/diom-noca/monday-demo",
