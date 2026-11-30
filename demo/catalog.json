@@ -70,6 +70,13 @@
     "product_name": "E-Signature"
   },
   {
+    "title": "Download an already signed sample PDF",
+    "demo": "",
+    "github": "https://github.com/diom-noca/digital-signature-demo",
+    "product": "https://noca.ai/digital-signature/",
+    "product_name": "Digital Signatures"
+  },
+  {
     "title": "Show a sample Salesforce opportunity list",
     "demo": "",
     "github": "https://github.com/diom-noca/salesforce-demo",
