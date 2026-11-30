@@ -144,15 +144,20 @@ def page(data: dict, *, faq_only: bool) -> str:
     catalog_path = ROOT / "demo" / "catalog.json"
     catalog_html = ""
     if catalog_path.exists() and not faq_only:
-        rows = []
+        groups = []
+        grouped = {}
         for item in json.loads(catalog_path.read_text()):
+            category = item.get("category") or "Other"
+            if category not in grouped:
+                grouped[category] = []
+                groups.append(category)
             demo = item.get("demo") or ""
             demo_cell = f'<a href="{html.escape(demo)}">Open</a>' if demo else "Not published yet"
             pages = item.get("pages") or ""
             if not pages and item.get("github", "").startswith("https://github.com/diom-noca/"):
                 pages = "https://diom-noca.github.io/" + item["github"].rstrip("/").split("/")[-1] + "/"
             pages_cell = f'<a href="{html.escape(pages)}">Page</a>' if pages else ""
-            rows.append(
+            grouped[category].append(
                 "<tr>"
                 f"<td>{html.escape(item['title'])}</td>"
                 f"<td>{demo_cell}</td>"
@@ -161,7 +166,15 @@ def page(data: dict, *, faq_only: bool) -> str:
                 f"<td><a href=\"{html.escape(item['product'])}\">{html.escape(item['product_name'])}</a></td>"
                 "</tr>"
             )
-        catalog_html = "<h2>Demos</h2><table><thead><tr><th>Demo</th><th>Live app</th><th>Example page</th><th>GitHub</th><th>Product</th></tr></thead><tbody>" + "".join(rows) + "</tbody></table>"
+        parts = ["<h2>Demos</h2>"]
+        for category in groups:
+            parts.append(f"<h3>{html.escape(category)}</h3>")
+            parts.append(
+                "<table><thead><tr><th>Demo</th><th>Live app</th><th>Example page</th><th>GitHub</th><th>Product</th></tr></thead><tbody>"
+                + "".join(grouped[category])
+                + "</tbody></table>"
+            )
+        catalog_html = "".join(parts)
     body = f"""
 <main>
   <p class="eyebrow">Noca demo</p>
@@ -191,9 +204,11 @@ def page(data: dict, *, faq_only: bool) -> str:
   </script>
   <style>
     body {{ font: 16px/1.5 Georgia, serif; margin: 0; color: #1b1b1b; background: #f7f5f1; }}
-    main {{ max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }}
+    main {{ max-width: 68rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }}
     h1 {{ font-family: Helvetica, Arial, sans-serif; line-height: 1.2; }}
-    h2 {{ font-family: Helvetica, Arial, sans-serif; font-size: 1.05rem; margin-top: 1.6rem; }}
+    h2, h3 {{ font-family: Helvetica, Arial, sans-serif; }}
+    h2 {{ font-size: 1.05rem; margin-top: 1.6rem; }}
+    h3 {{ font-size: 0.95rem; margin: 1.4rem 0 0.4rem; }}
     table {{ border-collapse: collapse; width: 100%; font: 14px/1.4 Helvetica, Arial, sans-serif; }}
     td, th {{ border-bottom: 1px solid #ddd; text-align: left; padding: 0.4rem; vertical-align: top; }}
     a {{ color: #1a4f8b; }}

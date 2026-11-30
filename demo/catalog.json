@@ -1,149 +1,170 @@
 [
   {
-    "title": "Generate a service quote PDF from a Word template",
-    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91393f826700b562b6f041e8b375d4e9d869bff2e66",
-    "github": "https://github.com/diom-noca/document-generation-demo",
-    "product": "https://noca.ai/document-generation/",
-    "product_name": "Document Generation"
-  },
-  {
     "title": "Build a vendor document review app from a prompt",
     "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91392a4207706537e6e51118a650a1dced59bfb2f61",
     "github": "https://github.com/diom-noca/ai-app-builder-demo",
     "product": "https://noca.ai/prompt-to-app/",
-    "product_name": "Prompt to App"
+    "product_name": "Prompt to App",
+    "category": "Apps"
   },
   {
     "title": "Refine a new-hire equipment app in four prompts",
     "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91394fe70750b542c6c0110de6e581fcad599af2e62",
     "github": "https://github.com/diom-noca/vibe-coding-demo",
     "product": "https://noca.ai/vibe-coding/",
-    "product_name": "Vibe Coding"
+    "product_name": "Vibe Coding",
+    "category": "Apps"
   },
   {
     "title": "Build a customer onboarding admin panel from a prompt",
     "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397af25220b542c6c0110de6e581fcad4cefc2961",
     "github": "https://github.com/diom-noca/internal-tool-builder-demo",
     "product": "https://noca.ai/internal-tool-builder/",
-    "product_name": "Internal Tool Builder"
-  },
-  {
-    "title": "Route purchase-order approvals by amount",
-    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397a5767702562e6b0e108b350d1ecbd1cbfb2f34/requests",
-    "github": "https://github.com/diom-noca/approval-workflow-demo",
-    "product": "https://noca.ai/approval-workflow/",
-    "product_name": "Approval Workflow"
+    "product_name": "Internal Tool Builder",
+    "category": "Apps"
   },
   {
     "title": "Build a vendor intake form with a signature",
     "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397fe7b760b542c6c0110de6e581fcad4ccfb2b65",
     "github": "https://github.com/diom-noca/ai-form-builder-demo",
     "product": "https://noca.ai/ai-form-builder/",
-    "product_name": "AI Form Builder"
+    "product_name": "AI Form Builder",
+    "category": "Apps"
   },
   {
-    "title": "Call a public REST API in batches of 3",
-    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397f87a740b542c6c0110de6e581fcad4ccab7b67",
-    "github": "https://github.com/diom-noca/integration-platform-demo",
-    "product": "https://noca.ai/integration-automation/",
-    "product_name": "Integration Platform"
-  },
-  {
-    "title": "Start a three-step order flow from a webhook",
-    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1f975270b542c6c0110de6e581fcad4c9ab7434",
-    "github": "https://github.com/diom-noca/workflow-automation-demo",
-    "product": "https://noca.ai/prompt-to-flow/",
-    "product_name": "Prompt to Flow"
-  },
-  {
-    "title": "Answer support questions and open a ticket",
-    "demo": "https://app.noca.ai/chat/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b821c1788723bdb55c436b77fbd1b42ba5cdcbe7526035678690317de350f4fc7d39baa2b668346867c8434",
-    "github": "https://github.com/diom-noca/ai-chatbot-demo",
-    "product": "https://noca.ai/prompt-to-bot/",
-    "product_name": "Prompt to Bot"
+    "title": "Generate a service quote PDF from a Word template",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91393f826700b562b6f041e8b375d4e9d869bff2e66",
+    "github": "https://github.com/diom-noca/document-generation-demo",
+    "product": "https://noca.ai/document-generation/",
+    "product_name": "Document Generation",
+    "category": "Documents"
   },
   {
     "title": "Sign a mutual NDA and download the record",
     "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91297fe22700b542c6c0110de6e581fcad499f07930",
     "github": "https://github.com/diom-noca/e-signature-demo",
     "product": "https://noca.ai/e-signature/",
-    "product_name": "E-Signature"
+    "product_name": "E-Signature",
+    "category": "Documents"
   },
   {
     "title": "Download an already signed sample PDF",
     "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea915c1fb76710b542c6c0110de6e581fcad7cffa753a",
     "github": "https://github.com/diom-noca/digital-signature-demo",
     "product": "https://noca.ai/digital-signature/",
-    "product_name": "Digital Signatures"
+    "product_name": "Digital Signatures",
+    "category": "Documents"
   },
   {
-    "title": "Show a sample Salesforce opportunity list",
-    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea915c0ad7a220b542c6c0110de6e581fcad7cffc7f33",
-    "github": "https://github.com/diom-noca/salesforce-demo",
-    "product": "https://noca.ai/integrations/salesforce/",
-    "product_name": "Salesforce"
+    "title": "Route purchase-order approvals by amount",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397a5767702562e6b0e108b350d1ecbd1cbfb2f34/requests",
+    "github": "https://github.com/diom-noca/approval-workflow-demo",
+    "product": "https://noca.ai/approval-workflow/",
+    "product_name": "Approval Workflow",
+    "category": "Workflows"
   },
   {
-    "title": "Show a sample HubSpot contact list",
-    "demo": "",
-    "github": "https://github.com/diom-noca/hubspot-demo",
-    "product": "https://noca.ai/integrations/hubspot/",
-    "product_name": "HubSpot"
+    "title": "Start a three-step order flow from a webhook",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1f975270b542c6c0110de6e581fcad4c9ab7434",
+    "github": "https://github.com/diom-noca/workflow-automation-demo",
+    "product": "https://noca.ai/prompt-to-flow/",
+    "product_name": "Prompt to Flow",
+    "category": "Workflows"
   },
   {
-    "title": "Show a sample Zendesk ticket list",
-    "demo": "",
-    "github": "https://github.com/diom-noca/zendesk-demo",
-    "product": "https://noca.ai/integrations/zendesk/",
-    "product_name": "Zendesk"
-  },
-  {
-    "title": "Show a sample Dynamics 365 account list",
-    "demo": "",
-    "github": "https://github.com/diom-noca/dynamics-365-demo",
-    "product": "https://noca.ai/integrations/microsoft-dynamics-365/",
-    "product_name": "Dynamics 365"
-  },
-  {
-    "title": "Show a sample Priority order list",
-    "demo": "",
-    "github": "https://github.com/diom-noca/priority-demo",
-    "product": "https://noca.ai/integrations/priority/",
-    "product_name": "Priority"
-  },
-  {
-    "title": "Show a sample NetSuite order list",
-    "demo": "",
-    "github": "https://github.com/diom-noca/netsuite-demo",
-    "product": "https://noca.ai/integrations/netsuite/",
-    "product_name": "NetSuite"
-  },
-  {
-    "title": "Show a sample SAP Business One order list",
-    "demo": "",
-    "github": "https://github.com/diom-noca/sap-demo",
-    "product": "https://noca.ai/integrations/sap-business-one/",
-    "product_name": "SAP Business One"
-  },
-  {
-    "title": "Show a sample monday.com vendor board",
-    "demo": "",
-    "github": "https://github.com/diom-noca/monday-demo",
-    "product": "https://noca.ai/integrations/monday/",
-    "product_name": "monday.com"
-  },
-  {
-    "title": "Four templates: invoice, purchase order, NDA, leave request",
-    "demo": "",
-    "github": "https://github.com/diom-noca/noca-templates",
-    "product": "https://noca.ai/templates/",
-    "product_name": "Templates"
+    "title": "Answer support questions and open a ticket",
+    "demo": "https://app.noca.ai/chat/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b821c1788723bdb55c436b77fbd1b42ba5cdcbe7526035678690317de350f4fc7d39baa2b668346867c8434",
+    "github": "https://github.com/diom-noca/ai-chatbot-demo",
+    "product": "https://noca.ai/prompt-to-bot/",
+    "product_name": "Prompt to Bot",
+    "category": "AI"
   },
   {
     "title": "Read a purchase-order PDF into a structured record",
     "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a",
     "github": "https://github.com/diom-noca/ai-agent-builder-demo",
     "product": "https://noca.ai/prompt-to-worker/",
-    "product_name": "Prompt to Worker"
+    "product_name": "Prompt to Worker",
+    "category": "AI"
+  },
+  {
+    "title": "Call a public REST API in batches of 3",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397f87a740b542c6c0110de6e581fcad4ccab7b67",
+    "github": "https://github.com/diom-noca/integration-platform-demo",
+    "product": "https://noca.ai/integration-automation/",
+    "product_name": "Integration Platform",
+    "category": "Integrations"
+  },
+  {
+    "title": "Show a sample Salesforce opportunity list",
+    "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea915c0ad7a220b542c6c0110de6e581fcad7cffc7f33",
+    "github": "https://github.com/diom-noca/salesforce-demo",
+    "product": "https://noca.ai/integrations/salesforce/",
+    "product_name": "Salesforce",
+    "category": "Integrations"
+  },
+  {
+    "title": "Show a sample HubSpot contact list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/hubspot-demo",
+    "product": "https://noca.ai/integrations/hubspot/",
+    "product_name": "HubSpot",
+    "category": "Integrations"
+  },
+  {
+    "title": "Show a sample Zendesk ticket list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/zendesk-demo",
+    "product": "https://noca.ai/integrations/zendesk/",
+    "product_name": "Zendesk",
+    "category": "Integrations"
+  },
+  {
+    "title": "Show a sample Dynamics 365 account list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/dynamics-365-demo",
+    "product": "https://noca.ai/integrations/microsoft-dynamics-365/",
+    "product_name": "Dynamics 365",
+    "category": "Integrations"
+  },
+  {
+    "title": "Show a sample Priority order list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/priority-demo",
+    "product": "https://noca.ai/integrations/priority/",
+    "product_name": "Priority",
+    "category": "Integrations"
+  },
+  {
+    "title": "Show a sample NetSuite order list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/netsuite-demo",
+    "product": "https://noca.ai/integrations/netsuite/",
+    "product_name": "NetSuite",
+    "category": "Integrations"
+  },
+  {
+    "title": "Show a sample SAP Business One order list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/sap-demo",
+    "product": "https://noca.ai/integrations/sap-business-one/",
+    "product_name": "SAP Business One",
+    "category": "Integrations"
+  },
+  {
+    "title": "Show a sample monday.com vendor board",
+    "demo": "",
+    "github": "https://github.com/diom-noca/monday-demo",
+    "product": "https://noca.ai/integrations/monday/",
+    "product_name": "monday.com",
+    "category": "Integrations"
+  },
+  {
+    "title": "Four templates: invoice, purchase order, NDA, leave request",
+    "demo": "",
+    "github": "https://github.com/diom-noca/noca-templates",
+    "product": "https://noca.ai/templates/",
+    "product_name": "Templates",
+    "category": "Templates"
   }
 ]
