@@ -6,7 +6,7 @@ The [platform overview](https://noca.ai/platform-overview/) is the product these
 
 ## What the demo does
 
-It lists the public demos in eight categories: Apps, Documents, Workflows, AI, Integrations, Solutions, Templates, and MCP. Open a live app to try it. Open the matching GitHub repo for the prompt. This catalog does not build an app and it does not call Noca.
+It lists the public demos in nine categories: Apps, Documents, Workflows, AI, Integrations, Solutions, Templates, MCP, and Use cases. Open a live app to try it. Open the matching GitHub repo for the prompt. This catalog does not build an app and it does not call Noca.
 
 ## Flow
 
@@ -96,6 +96,12 @@ The list is grouped by category.
 |---|---|---|---|---|
 | Connect Claude, ChatGPT and Grok to Noca | n/a | [Page](https://diom-noca.github.io/noca-mcp-server/) | [noca-mcp-server](https://github.com/diom-noca/noca-mcp-server) | [MCP Server](https://noca.ai/mcp/) |
 
+### Use cases
+
+| Demo | Live app | Example page | GitHub | Product |
+|---|---|---|---|---|
+| Seventy use cases with public prompts | n/a | [Page](https://diom-noca.github.io/noca-use-cases/) | [noca-use-cases](https://github.com/diom-noca/noca-use-cases) | [Use cases](https://noca.ai/use-cases/) |
+
 ### Templates
 
 | Demo | Live app | Example page | GitHub | Product |
@@ -125,7 +131,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, and the MCP server package. Each template has its own row. Invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, and expense report have public pages. The sales quote template does not have a public view URL yet. The MCP server package has no public page.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, the MCP server package, and seventy use cases. Each template has its own row. Invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, and expense report have public pages. The sales quote template does not have a public view URL yet. The MCP server package and the use cases repo have no single public page.
 
 ### Why is there no build prompt?
 

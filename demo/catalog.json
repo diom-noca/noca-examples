@@ -279,5 +279,14 @@
     "product": "https://noca.ai/mcp/",
     "product_name": "MCP Server",
     "category": "MCP"
+  },
+  {
+    "title": "Seventy use cases with public prompts",
+    "demo": "",
+    "demo_label": "n/a",
+    "github": "https://github.com/diom-noca/noca-use-cases",
+    "product": "https://noca.ai/use-cases/",
+    "product_name": "Use cases",
+    "category": "Use cases"
   }
 ]
