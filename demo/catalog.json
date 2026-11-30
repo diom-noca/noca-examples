@@ -77,6 +77,48 @@
     "product_name": "Salesforce"
   },
   {
+    "title": "Show a sample HubSpot contact list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/hubspot-demo",
+    "product": "https://noca.ai/integrations/hubspot/",
+    "product_name": "HubSpot"
+  },
+  {
+    "title": "Show a sample Zendesk ticket list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/zendesk-demo",
+    "product": "https://noca.ai/integrations/zendesk/",
+    "product_name": "Zendesk"
+  },
+  {
+    "title": "Show a sample Dynamics 365 account list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/dynamics-365-demo",
+    "product": "https://noca.ai/integrations/microsoft-dynamics-365/",
+    "product_name": "Dynamics 365"
+  },
+  {
+    "title": "Show a sample Priority order list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/priority-demo",
+    "product": "https://noca.ai/integrations/priority/",
+    "product_name": "Priority"
+  },
+  {
+    "title": "Show a sample NetSuite order list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/netsuite-demo",
+    "product": "https://noca.ai/integrations/netsuite/",
+    "product_name": "NetSuite"
+  },
+  {
+    "title": "Show a sample SAP Business One order list",
+    "demo": "",
+    "github": "https://github.com/diom-noca/sap-demo",
+    "product": "https://noca.ai/integrations/sap-business-one/",
+    "product_name": "SAP Business One"
+  },
+  {
     "title": "Show a sample monday.com vendor board",
     "demo": "",
     "github": "https://github.com/diom-noca/monday-demo",
