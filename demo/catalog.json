@@ -288,5 +288,13 @@
     "product": "https://noca.ai/use-cases/",
     "product_name": "Use cases",
     "category": "Use cases"
+  },
+  {
+    "title": "Play a fictional support call and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/ai-voice-agent-demo",
+    "product": "https://noca.ai/ai-voice-agent/",
+    "product_name": "AI Voice Agent",
+    "category": "AI"
   }
 ]
