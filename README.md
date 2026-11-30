@@ -64,10 +64,6 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, monday.com, and four templates. monday.com and the templates repo do not have a public view URL yet.
 
-### How do I add a demo?
-
-Add a row only after the demo has a public view URL that loads without a sign-in. Also link its GitHub repo and its noca.ai product page.
-
 ### Why is there no build prompt?
 
 This catalog has no build prompt. Each linked repository has its own prompt.

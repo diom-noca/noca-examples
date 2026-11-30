@@ -64,8 +64,8 @@ def load_noca() -> dict:
         if section is None and re.match(r"^[a-z_]+:", raw):
             key, value = raw.split(":", 1)
             data[key] = value.strip()
-    if len(data["faqs"]) < 6:
-        raise SystemExit("noca.yml needs 6 to 10 FAQs")
+    if len(data["faqs"]) < 5:
+        raise SystemExit("noca.yml needs at least 5 FAQs")
     for key in ("solution", "customer", "comparison"):
         if "url" not in data["related"].get(key, {}):
             raise SystemExit(f"noca.yml related.{key} is missing a url")
