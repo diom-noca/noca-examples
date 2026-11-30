@@ -137,7 +137,7 @@
   },
   {
     "title": "Show a sample NetSuite order list",
-    "demo": "",
+    "demo": "https://app.noca.ai/s/NivN9x0",
     "github": "https://github.com/diom-noca/netsuite-demo",
     "product": "https://noca.ai/integrations/netsuite/",
     "product_name": "NetSuite",
