@@ -208,11 +208,11 @@
     "category": "Solutions"
   },
   {
-    "title": "Eight templates: invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, expense report, sales quote",
+    "title": "Invoice template",
     "demo": "https://app.noca.ai/s/AyiKwzF",
     "github": "https://github.com/diom-noca/noca-templates",
-    "product": "https://noca.ai/templates/",
-    "product_name": "Templates",
+    "product": "https://noca.ai/templates/invoice-template/",
+    "product_name": "Invoice template",
     "category": "Templates"
   },
   {
@@ -221,6 +221,54 @@
     "github": "https://github.com/diom-noca/noca-templates",
     "product": "https://noca.ai/templates/purchase-order-form/",
     "product_name": "Purchase order form",
+    "category": "Templates"
+  },
+  {
+    "title": "NDA template",
+    "demo": "",
+    "github": "https://github.com/diom-noca/noca-templates",
+    "product": "https://noca.ai/templates/nda-template/",
+    "product_name": "NDA template",
+    "category": "Templates"
+  },
+  {
+    "title": "Leave request template",
+    "demo": "",
+    "github": "https://github.com/diom-noca/noca-templates",
+    "product": "https://noca.ai/templates/leave-request-form/",
+    "product_name": "Leave request form",
+    "category": "Templates"
+  },
+  {
+    "title": "Vendor onboarding template",
+    "demo": "",
+    "github": "https://github.com/diom-noca/noca-templates",
+    "product": "https://noca.ai/templates/vendor-onboarding-form/",
+    "product_name": "Vendor onboarding form",
+    "category": "Templates"
+  },
+  {
+    "title": "Employee onboarding template",
+    "demo": "",
+    "github": "https://github.com/diom-noca/noca-templates",
+    "product": "https://noca.ai/templates/employee-onboarding-form/",
+    "product_name": "Employee onboarding form",
+    "category": "Templates"
+  },
+  {
+    "title": "Expense report template",
+    "demo": "",
+    "github": "https://github.com/diom-noca/noca-templates",
+    "product": "https://noca.ai/templates/expense-report-form/",
+    "product_name": "Expense report form",
+    "category": "Templates"
+  },
+  {
+    "title": "Sales quote template",
+    "demo": "",
+    "github": "https://github.com/diom-noca/noca-templates",
+    "product": "https://noca.ai/templates/sales-quote-template/",
+    "product_name": "Sales quote template",
     "category": "Templates"
   },
   {

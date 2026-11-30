@@ -41,7 +41,7 @@ faqs:
   - q: How do I try a demo?
     a: Open the live app link in the table. Use the example page for the FAQ, or the GitHub link for the prompt. The companies in those demos are fictional.
   - q: Which demos are listed?
-    a: Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, and the MCP server package. The invoice and purchase order templates have public pages. The other template folders do not have a public view URL yet. The MCP server package has no public page.
+    a: Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, and the MCP server package. Each template has its own row. Invoice and purchase order have public pages. The other template folders do not have a public view URL yet. The MCP server package has no public page.
   - q: Why is there no build prompt?
     a: This catalog has no build prompt. Each linked repository has its own prompt.
   - q: Why is there no MCP URL?
