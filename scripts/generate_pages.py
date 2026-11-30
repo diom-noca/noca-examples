@@ -177,6 +177,7 @@ def page(data: dict, *, faq_only: bool) -> str:
         catalog_html = "".join(parts)
     body = f"""
 <main>
+  <p class="brand"><a href="https://noca.ai/"><img src="noca-logo.svg" alt="Noca" height="36"></a></p>
   <p class="eyebrow">Noca demo</p>
   <h1>{html.escape(data['title'])}</h1>
   <p>{html.escape(data['one_liner'])}</p>
@@ -199,6 +200,7 @@ def page(data: dict, *, faq_only: bool) -> str:
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{html.escape(data['title'])}</title>
   <link rel="canonical" href="{html.escape(data['pages'])}">
+  <link rel="icon" href="noca-icon.png" type="image/png">
   <script type="application/ld+json">
 {json_ld}
   </script>
@@ -213,6 +215,8 @@ def page(data: dict, *, faq_only: bool) -> str:
     td, th {{ border-bottom: 1px solid #ddd; text-align: left; padding: 0.4rem; vertical-align: top; }}
     a {{ color: #1a4f8b; }}
     .button {{ display: inline-block; background: #1a4f8b; color: white; text-decoration: none; padding: 0.45rem 0.8rem; border-radius: 4px; margin-right: 0.8rem; }}
+    .brand {{ margin: 0 0 1.2rem; }}
+    .brand img {{ display: block; height: 36px; width: auto; }}
     .eyebrow {{ letter-spacing: 0.08em; text-transform: uppercase; font: 12px Helvetica, Arial, sans-serif; color: #666; }}
   </style>
 </head>
@@ -243,6 +247,10 @@ def main() -> None:
         lines.insert(4, f"Live demo: {data['demo_url']}")
     (docs / "llms.txt").write_text("\n".join(lines))
     (docs / ".nojekyll").write_text("")
+    for name in ("noca-logo.svg", "noca-icon.png"):
+        source = ROOT / "assets" / name
+        if source.exists():
+            (docs / name).write_bytes(source.read_bytes())
     print("wrote docs/index.html docs/faq.html docs/llms.txt")
 
 

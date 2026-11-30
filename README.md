@@ -1,3 +1,5 @@
+<p><a href="https://noca.ai/"><img src="assets/noca-logo.svg" alt="Noca" height="36"></a> <img src="assets/noca-icon.png" alt="Noca icon" height="36"></p>
+
 # Index of Noca demo repositories
 
 The [platform overview](https://noca.ai/platform-overview/) is the product these demos belong to. This repository is the catalog of the public demos, with a live app, an example page, a GitHub repo, and a product page for each one.
