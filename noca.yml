@@ -1,8 +1,8 @@
 repo: noca-examples
-title: Index of Noca demo repositories
+title: Noca documentation index
 github: https://github.com/diom-noca/noca-examples
 pages: https://diom-noca.github.io/noca-examples/
-one_liner: A catalog of the public Noca demos, with each product page, GitHub repo, and live app.
+one_liner: An overview of Noca and an index of the product docs, with a live demo for each published example.
 product: Platform overview
 product_url: https://noca.ai/platform-overview/
 demo_url:
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/
 faqs:
   - q: What is this repository?
-    a: It is the index of public Noca demos. It does not build an app. Each row links a live app, an example page, a GitHub repo, and a product page.
+    a: It is the documentation index for Noca. It starts with an overview, then links each product doc and the matching GitHub demo. It does not build an app.
   - q: How do I try a demo?
     a: Open the live app link in the table. Use the example page for the FAQ, or the GitHub link for the prompt. The companies in those demos are fictional.
   - q: Which demos are listed?

@@ -1,12 +1,45 @@
 <p><a href="https://noca.ai/"><img src="assets/noca-logo.svg" alt="Noca" height="36"></a> <img src="assets/noca-icon.png" alt="Noca icon" height="36"></p>
 
-# Index of Noca demo repositories
+# Noca documentation index
 
-The [platform overview](https://noca.ai/platform-overview/) is the product these demos belong to. This repository is the catalog of the public demos, with a live app, an example page, a GitHub repo, and a product page for each one.
+This repository is the documentation index for Noca. Start with the overview, then open a product page or a demo. The [platform overview](https://noca.ai/platform-overview/) is the product home. This file does not build an app and it does not call Noca.
+
+## Overview
+
+Noca is an AI business automation platform. Teams build apps, forms, documents, e-signatures, workflows, and AI agents from prompts, and connect them to business systems. The same workspace can be used from ChatGPT, Claude, and Grok through the Noca MCP Server.
+
+A typical process is: collect data in a form or app, generate a document, collect a signature, route an approval, and write the result to a CRM or ERP. The demos below show one step of that process with mock data.
+
+## Documentation index
+
+| Topic | Product docs | GitHub |
+|---|---|---|
+| Platform | [Platform overview](https://noca.ai/platform-overview/) | [noca-examples](https://github.com/diom-noca/noca-examples) |
+| Apps | [Noca Apps](https://noca.ai/prompt-to-app/) | [ai-app-builder-demo](https://github.com/diom-noca/ai-app-builder-demo) |
+| Forms | [AI Form Builder](https://noca.ai/ai-form-builder/) | [ai-form-builder-demo](https://github.com/diom-noca/ai-form-builder-demo) |
+| Documents | [Document Generation](https://noca.ai/document-generation/) | [document-generation-demo](https://github.com/diom-noca/document-generation-demo) |
+| Templates | [Templates](https://noca.ai/templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) |
+| E-signature | [E-Signature](https://noca.ai/e-signature/) | [e-signature-demo](https://github.com/diom-noca/e-signature-demo) |
+| Digital signature | [Digital Signatures](https://noca.ai/digital-signature/) | [digital-signature-demo](https://github.com/diom-noca/digital-signature-demo) |
+| Workflows | [Noca Flows](https://noca.ai/prompt-to-flow/) | [workflow-automation-demo](https://github.com/diom-noca/workflow-automation-demo) |
+| Approvals | [Approval Workflow](https://noca.ai/approval-workflow/) | [approval-workflow-demo](https://github.com/diom-noca/approval-workflow-demo) |
+| Integrations | [All integrations](https://noca.ai/integrations/) | See the Integrations rows below |
+| Solutions | [All solutions](https://noca.ai/solutions/) | See the Solutions rows below |
+| AI workers | [Noca Workers](https://noca.ai/prompt-to-worker/) | [ai-agent-builder-demo](https://github.com/diom-noca/ai-agent-builder-demo) |
+| Chatbots | [Noca Bots](https://noca.ai/prompt-to-bot/) | [ai-chatbot-demo](https://github.com/diom-noca/ai-chatbot-demo) |
+| Voice | [AI Voice Agent](https://noca.ai/ai-voice-agent/) | [ai-voice-agent-demo](https://github.com/diom-noca/ai-voice-agent-demo) |
+| MCP | [Noca MCP Server](https://noca.ai/mcp/) | [noca-mcp-server](https://github.com/diom-noca/noca-mcp-server) |
+| Use cases | [Use cases](https://noca.ai/use-cases/) | [noca-use-cases](https://github.com/diom-noca/noca-use-cases) |
+| Customers | [Customer stories](https://noca.ai/customers/) | |
+| Comparisons | [Compare Noca](https://noca.ai/compare/) | |
+| Glossary | [Glossary](https://noca.ai/glossary/) | |
+| Support | [Help Center](https://support.noca.ai/) | |
+| Videos | [Video library](https://noca.ai/videos/) | |
+| Machine-readable index | [llms.txt](https://noca.ai/llms.txt) | |
 
 ## What the demo does
 
-It lists the public demos in nine categories: Apps, Documents, Workflows, AI, Integrations, Solutions, Templates, MCP, and Use cases. Open a live app to try it. Open the matching GitHub repo for the prompt. This catalog does not build an app and it does not call Noca.
+The tables below list the public demos in nine categories: Apps, Documents, Workflows, AI, Integrations, Solutions, Templates, MCP, and Use cases. Open a live app to try it. Open the matching GitHub repo for the prompt.
 
 ## Flow
 
@@ -152,7 +185,7 @@ Each demo repo was built in Noca from its own prompt and published as a view lin
 
 ### What is this repository?
 
-It is the index of public Noca demos. It does not build an app. Each row links a live app, an example page, a GitHub repo, and a product page.
+It is the documentation index for Noca. It starts with an overview, then links each product doc and the matching GitHub demo. It does not build an app.
 
 ### How do I try a demo?
 

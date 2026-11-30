@@ -183,9 +183,36 @@ def page(data: dict, *, faq_only: bool) -> str:
     body = f"""
 <main>
   <p class="brand"><a href="https://noca.ai/"><img src="noca-logo.svg" alt="Noca" height="36"></a></p>
-  <p class="eyebrow">Noca demo</p>
+  <p class="eyebrow">Noca docs</p>
   <h1>{html.escape(data['title'])}</h1>
   <p>{html.escape(data['one_liner'])}</p>
+  <h2>Overview</h2>
+  <p>Noca is an AI business automation platform. Teams build apps, forms, documents, e-signatures, workflows, and AI agents from prompts, and connect them to business systems. The same workspace can be used from ChatGPT, Claude, and Grok through the Noca MCP Server.</p>
+  <h2>Documentation index</h2>
+  <table><thead><tr><th>Topic</th><th>Product docs</th><th>GitHub</th></tr></thead><tbody>
+  <tr><td>Platform</td><td><a href="https://noca.ai/platform-overview/">Platform overview</a></td><td><a href="https://github.com/diom-noca/noca-examples">noca-examples</a></td></tr>
+  <tr><td>Apps</td><td><a href="https://noca.ai/prompt-to-app/">Noca Apps</a></td><td><a href="https://github.com/diom-noca/ai-app-builder-demo">ai-app-builder-demo</a></td></tr>
+  <tr><td>Forms</td><td><a href="https://noca.ai/ai-form-builder/">AI Form Builder</a></td><td><a href="https://github.com/diom-noca/ai-form-builder-demo">ai-form-builder-demo</a></td></tr>
+  <tr><td>Documents</td><td><a href="https://noca.ai/document-generation/">Document Generation</a></td><td><a href="https://github.com/diom-noca/document-generation-demo">document-generation-demo</a></td></tr>
+  <tr><td>Templates</td><td><a href="https://noca.ai/templates/">Templates</a></td><td><a href="https://github.com/diom-noca/noca-templates">noca-templates</a></td></tr>
+  <tr><td>E-signature</td><td><a href="https://noca.ai/e-signature/">E-Signature</a></td><td><a href="https://github.com/diom-noca/e-signature-demo">e-signature-demo</a></td></tr>
+  <tr><td>Digital signature</td><td><a href="https://noca.ai/digital-signature/">Digital Signatures</a></td><td><a href="https://github.com/diom-noca/digital-signature-demo">digital-signature-demo</a></td></tr>
+  <tr><td>Workflows</td><td><a href="https://noca.ai/prompt-to-flow/">Noca Flows</a></td><td><a href="https://github.com/diom-noca/workflow-automation-demo">workflow-automation-demo</a></td></tr>
+  <tr><td>Approvals</td><td><a href="https://noca.ai/approval-workflow/">Approval Workflow</a></td><td><a href="https://github.com/diom-noca/approval-workflow-demo">approval-workflow-demo</a></td></tr>
+  <tr><td>Integrations</td><td><a href="https://noca.ai/integrations/">All integrations</a></td><td>See the Integrations rows below</td></tr>
+  <tr><td>Solutions</td><td><a href="https://noca.ai/solutions/">All solutions</a></td><td>See the Solutions rows below</td></tr>
+  <tr><td>AI workers</td><td><a href="https://noca.ai/prompt-to-worker/">Noca Workers</a></td><td><a href="https://github.com/diom-noca/ai-agent-builder-demo">ai-agent-builder-demo</a></td></tr>
+  <tr><td>Chatbots</td><td><a href="https://noca.ai/prompt-to-bot/">Noca Bots</a></td><td><a href="https://github.com/diom-noca/ai-chatbot-demo">ai-chatbot-demo</a></td></tr>
+  <tr><td>Voice</td><td><a href="https://noca.ai/ai-voice-agent/">AI Voice Agent</a></td><td><a href="https://github.com/diom-noca/ai-voice-agent-demo">ai-voice-agent-demo</a></td></tr>
+  <tr><td>MCP</td><td><a href="https://noca.ai/mcp/">Noca MCP Server</a></td><td><a href="https://github.com/diom-noca/noca-mcp-server">noca-mcp-server</a></td></tr>
+  <tr><td>Use cases</td><td><a href="https://noca.ai/use-cases/">Use cases</a></td><td><a href="https://github.com/diom-noca/noca-use-cases">noca-use-cases</a></td></tr>
+  <tr><td>Customers</td><td><a href="https://noca.ai/customers/">Customer stories</a></td><td></td></tr>
+  <tr><td>Comparisons</td><td><a href="https://noca.ai/compare/">Compare Noca</a></td><td></td></tr>
+  <tr><td>Glossary</td><td><a href="https://noca.ai/glossary/">Glossary</a></td><td></td></tr>
+  <tr><td>Support</td><td><a href="https://support.noca.ai/">Help Center</a></td><td></td></tr>
+  <tr><td>Videos</td><td><a href="https://noca.ai/videos/">Video library</a></td><td></td></tr>
+  <tr><td>Machine-readable index</td><td><a href="https://noca.ai/llms.txt">llms.txt</a></td><td></td></tr>
+  </tbody></table>
   <p>{demo_button}
      <a class="button" href="{html.escape(signup)}">Start free</a>
      {sample_link}</p>
