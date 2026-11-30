@@ -103,7 +103,7 @@ The list is grouped by category.
 | Invoice template | [Open](https://app.noca.ai/s/AyiKwzF) | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Invoice template](https://noca.ai/templates/invoice-template/) |
 | Purchase order template | [Open](https://app.noca.ai/s/yMUOEjn) | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Purchase order form](https://noca.ai/templates/purchase-order-form/) |
 | NDA template | [Open](https://app.noca.ai/s/i6wCS00) | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [NDA template](https://noca.ai/templates/nda-template/) |
-| Leave request template | Not published yet | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Leave request form](https://noca.ai/templates/leave-request-form/) |
+| Leave request template | [Open](https://app.noca.ai/s/JlQxjRp) | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Leave request form](https://noca.ai/templates/leave-request-form/) |
 | Vendor onboarding template | Not published yet | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Vendor onboarding form](https://noca.ai/templates/vendor-onboarding-form/) |
 | Employee onboarding template | Not published yet | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Employee onboarding form](https://noca.ai/templates/employee-onboarding-form/) |
 | Expense report template | Not published yet | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Expense report form](https://noca.ai/templates/expense-report-form/) |
@@ -125,7 +125,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, and the MCP server package. Each template has its own row. Invoice, purchase order, and NDA have public pages. The other template folders do not have a public view URL yet. The MCP server package has no public page.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, and the MCP server package. Each template has its own row. Invoice, purchase order, NDA, and leave request have public pages. The other template folders do not have a public view URL yet. The MCP server package has no public page.
 
 ### Why is there no build prompt?
 
