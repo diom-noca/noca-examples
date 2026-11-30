@@ -70,7 +70,7 @@ The list is grouped by category.
 | Call a public REST API in batches of 3 | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91397f87a740b542c6c0110de6e581fcad4ccab7b67) | [Page](https://diom-noca.github.io/integration-platform-demo/) | [integration-platform-demo](https://github.com/diom-noca/integration-platform-demo) | [Integration Platform](https://noca.ai/integration-automation/) |
 | Show a sample Salesforce opportunity list | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea915c0ad7a220b542c6c0110de6e581fcad7cffc7f33) | [Page](https://diom-noca.github.io/salesforce-demo/) | [salesforce-demo](https://github.com/diom-noca/salesforce-demo) | [Salesforce](https://noca.ai/integrations/salesforce/) |
 | Show a sample HubSpot contact list | [Open](https://app.noca.ai/s/v91QxGw) | [Page](https://diom-noca.github.io/hubspot-demo/) | [hubspot-demo](https://github.com/diom-noca/hubspot-demo) | [HubSpot](https://noca.ai/integrations/hubspot/) |
-| Show a sample Zendesk ticket list | Not published yet | [Page](https://diom-noca.github.io/zendesk-demo/) | [zendesk-demo](https://github.com/diom-noca/zendesk-demo) | [Zendesk](https://noca.ai/integrations/zendesk/) |
+| Show a sample Zendesk ticket list | [Open](https://app.noca.ai/s/BBb0zgD) | [Page](https://diom-noca.github.io/zendesk-demo/) | [zendesk-demo](https://github.com/diom-noca/zendesk-demo) | [Zendesk](https://noca.ai/integrations/zendesk/) |
 | Show a sample Dynamics 365 account list | Not published yet | [Page](https://diom-noca.github.io/dynamics-365-demo/) | [dynamics-365-demo](https://github.com/diom-noca/dynamics-365-demo) | [Dynamics 365](https://noca.ai/integrations/microsoft-dynamics-365/) |
 | Show a sample Priority order list | Not published yet | [Page](https://diom-noca.github.io/priority-demo/) | [priority-demo](https://github.com/diom-noca/priority-demo) | [Priority](https://noca.ai/integrations/priority/) |
 | Show a sample NetSuite order list | Not published yet | [Page](https://diom-noca.github.io/netsuite-demo/) | [netsuite-demo](https://github.com/diom-noca/netsuite-demo) | [NetSuite](https://noca.ai/integrations/netsuite/) |
@@ -99,7 +99,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, and four templates. Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, monday.com, and the templates repo do not have a public view URL yet.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, and four templates. Dynamics 365, Priority, NetSuite, SAP Business One, monday.com, and the templates repo do not have a public view URL yet.
 
 ### Why is there no build prompt?
 
