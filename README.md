@@ -76,7 +76,7 @@ The list is grouped by category.
 | Show a sample Dynamics 365 account list | [Open](https://app.noca.ai/s/5oXXaE7) | [Page](https://diom-noca.github.io/dynamics-365-demo/) | [dynamics-365-demo](https://github.com/diom-noca/dynamics-365-demo) | [Dynamics 365](https://noca.ai/integrations/microsoft-dynamics-365/) |
 | Show a sample Priority order list | [Open](https://app.noca.ai/s/mXKu64U) | [Page](https://diom-noca.github.io/priority-demo/) | [priority-demo](https://github.com/diom-noca/priority-demo) | [Priority](https://noca.ai/integrations/priority/) |
 | Show a sample NetSuite order list | [Open](https://app.noca.ai/s/NivN9x0) | [Page](https://diom-noca.github.io/netsuite-demo/) | [netsuite-demo](https://github.com/diom-noca/netsuite-demo) | [NetSuite](https://noca.ai/integrations/netsuite/) |
-| Show a sample SAP Business One order list | Not published yet | [Page](https://diom-noca.github.io/sap-demo/) | [sap-demo](https://github.com/diom-noca/sap-demo) | [SAP Business One](https://noca.ai/integrations/sap-business-one/) |
+| Show a sample SAP Business One order list | [Open](https://app.noca.ai/s/6Vkiwcs) | [Page](https://diom-noca.github.io/sap-demo/) | [sap-demo](https://github.com/diom-noca/sap-demo) | [SAP Business One](https://noca.ai/integrations/sap-business-one/) |
 | Show a sample monday.com vendor board | Not published yet | [Page](https://diom-noca.github.io/monday-demo/) | [monday-demo](https://github.com/diom-noca/monday-demo) | [monday.com](https://noca.ai/integrations/monday/) |
 
 ### Solutions
@@ -112,7 +112,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, four templates, and six solutions. SAP Business One, monday.com, the six solution demos, and the templates repo do not have a public view URL yet.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, four templates, and six solutions. monday.com, the six solution demos, and the templates repo do not have a public view URL yet.
 
 ### Why is there no build prompt?
 

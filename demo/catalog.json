@@ -145,7 +145,7 @@
   },
   {
     "title": "Show a sample SAP Business One order list",
-    "demo": "",
+    "demo": "https://app.noca.ai/s/6Vkiwcs",
     "github": "https://github.com/diom-noca/sap-demo",
     "product": "https://noca.ai/integrations/sap-business-one/",
     "product_name": "SAP Business One",
