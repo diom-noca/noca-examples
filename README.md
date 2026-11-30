@@ -79,6 +79,14 @@ The list is grouped by category.
 | NetSuite: update an order status and download the record | [Open](https://app.noca.ai/s/NivN9x0) | [Page](https://diom-noca.github.io/netsuite-demo/) | [netsuite-demo](https://github.com/diom-noca/netsuite-demo) | [NetSuite](https://noca.ai/integrations/netsuite/) |
 | SAP Business One: update an order status and download the record | [Open](https://app.noca.ai/s/6Vkiwcs) | [Page](https://diom-noca.github.io/sap-demo/) | [sap-demo](https://github.com/diom-noca/sap-demo) | [SAP Business One](https://noca.ai/integrations/sap-business-one/) |
 | monday.com: update a board item and download the record | [Open](https://app.noca.ai/s/oHF07o6) | [Page](https://diom-noca.github.io/monday-demo/) | [monday-demo](https://github.com/diom-noca/monday-demo) | [monday.com](https://noca.ai/integrations/monday/) |
+| Slack: update a message status and download the record | Not published yet | [Page](https://diom-noca.github.io/slack-demo/) | [slack-demo](https://github.com/diom-noca/slack-demo) | [Slack](https://noca.ai/integrations/slack/) |
+| Jira: update an issue status and download the record | Not published yet | [Page](https://diom-noca.github.io/jira-demo/) | [jira-demo](https://github.com/diom-noca/jira-demo) | [Jira](https://noca.ai/integrations/jira/) |
+| Notion: update a page status and download the record | Not published yet | [Page](https://diom-noca.github.io/notion-demo/) | [notion-demo](https://github.com/diom-noca/notion-demo) | [Notion](https://noca.ai/integrations/notion/) |
+| Airtable: update a record status and download the record | Not published yet | [Page](https://diom-noca.github.io/airtable-demo/) | [airtable-demo](https://github.com/diom-noca/airtable-demo) | [Airtable](https://noca.ai/integrations/airtable/) |
+| Gmail: update a message status and download the record | Not published yet | [Page](https://diom-noca.github.io/gmail-demo/) | [gmail-demo](https://github.com/diom-noca/gmail-demo) | [Gmail](https://noca.ai/integrations/gmail/) |
+| Google Sheets: update a row status and download the record | Not published yet | [Page](https://diom-noca.github.io/google-sheets-demo/) | [google-sheets-demo](https://github.com/diom-noca/google-sheets-demo) | [Google Sheets](https://noca.ai/integrations/google-sheets/) |
+| Google Drive: update a file status and download the record | Not published yet | [Page](https://diom-noca.github.io/google-drive-demo/) | [google-drive-demo](https://github.com/diom-noca/google-drive-demo) | [Google Drive](https://noca.ai/integrations/google-drive/) |
+| Shopify: update an order status and download the record | Not published yet | [Page](https://diom-noca.github.io/shopify-demo/) | [shopify-demo](https://github.com/diom-noca/shopify-demo) | [Shopify](https://noca.ai/integrations/shopify/) |
 
 ### Solutions
 
@@ -132,7 +140,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, the MCP server package, seventy use cases, and the voice agent. Each template has its own row. All eight templates have public pages. The MCP server package and the use cases repo have no single public page. The voice agent has no public demo.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, Slack, Jira, Notion, Airtable, Gmail, Google Sheets, Google Drive, Shopify, eight templates, six solutions, the MCP server package, seventy use cases, and the voice agent. Each template has its own row. All eight templates have public pages. Slack, Jira, Notion, Airtable, Gmail, Google Sheets, Google Drive, and Shopify do not have a public view URL yet. The MCP server package and the use cases repo have no single public page. The voice agent has no public demo.
 
 ### Why is there no build prompt?
 
