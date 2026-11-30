@@ -43,6 +43,7 @@ This catalog has no build prompt. Each linked repository has its own prompt.
 | Answer support questions and open a ticket | [Open](https://app.noca.ai/chat/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b821c1788723bdb55c436b77fbd1b42ba5cdcbe7526035678690317de350f4fc7d39baa2b668346867c8434) | [Page](https://diom-noca.github.io/ai-chatbot-demo/) | [ai-chatbot-demo](https://github.com/diom-noca/ai-chatbot-demo) | [Prompt to Bot](https://noca.ai/prompt-to-bot/) |
 | Sign a mutual NDA and download the record | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea91297fe22700b542c6c0110de6e581fcad499f07930) | [Page](https://diom-noca.github.io/e-signature-demo/) | [e-signature-demo](https://github.com/diom-noca/e-signature-demo) | [E-Signature](https://noca.ai/e-signature/) |
 | Show a sample monday.com vendor board | Not published yet | [Page](https://diom-noca.github.io/monday-demo/) | [monday-demo](https://github.com/diom-noca/monday-demo) | [monday.com](https://noca.ai/integrations/monday/) |
+| Four templates: invoice, purchase order, NDA, leave request | Not published yet | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Templates](https://noca.ai/templates/) |
 | Read a purchase-order PDF into a structured record | [Open](https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea912c1a474730b542c6c0110de6e581fcad4c9fb7c3a) | [Page](https://diom-noca.github.io/ai-agent-builder-demo/) | [ai-agent-builder-demo](https://github.com/diom-noca/ai-agent-builder-demo) | [Prompt to Worker](https://noca.ai/prompt-to-worker/) |
 
 ## How it works
@@ -61,7 +62,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, and monday.com. The monday.com demo does not have a public view URL yet.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, monday.com, and four templates. monday.com and the templates repo do not have a public view URL yet.
 
 ### How do I add a demo?
 
