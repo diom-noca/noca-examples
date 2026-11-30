@@ -48,7 +48,7 @@
     "category": "Documents"
   },
   {
-    "title": "Download an already signed sample PDF",
+    "title": "Digital signatures: download a signed PDF",
     "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea915c1fb76710b542c6c0110de6e581fcad7cffa753a",
     "github": "https://github.com/diom-noca/digital-signature-demo",
     "product": "https://noca.ai/digital-signature/",
@@ -96,7 +96,7 @@
     "category": "Integrations"
   },
   {
-    "title": "Show a sample Salesforce opportunity list",
+    "title": "Salesforce: update an opportunity stage and download the record",
     "demo": "https://app.noca.ai/web/view/2e32b01bb6a1c2708c3f1644b38af87d66fc0c2301de6b82604ad73e2fdc59d42abb658b424ea915c0ad7a220b542c6c0110de6e581fcad7cffc7f33",
     "github": "https://github.com/diom-noca/salesforce-demo",
     "product": "https://noca.ai/integrations/salesforce/",
@@ -104,7 +104,7 @@
     "category": "Integrations"
   },
   {
-    "title": "Show a sample HubSpot contact list",
+    "title": "HubSpot: update a contact stage and download the record",
     "demo": "https://app.noca.ai/s/v91QxGw",
     "github": "https://github.com/diom-noca/hubspot-demo",
     "product": "https://noca.ai/integrations/hubspot/",
@@ -112,7 +112,7 @@
     "category": "Integrations"
   },
   {
-    "title": "Show a sample Zendesk ticket list",
+    "title": "Zendesk: update a ticket status and download the record",
     "demo": "https://app.noca.ai/s/BBb0zgD",
     "github": "https://github.com/diom-noca/zendesk-demo",
     "product": "https://noca.ai/integrations/zendesk/",
@@ -120,7 +120,7 @@
     "category": "Integrations"
   },
   {
-    "title": "Show a sample Dynamics 365 account list",
+    "title": "Dynamics 365: update an account status and download the record",
     "demo": "https://app.noca.ai/s/5oXXaE7",
     "github": "https://github.com/diom-noca/dynamics-365-demo",
     "product": "https://noca.ai/integrations/microsoft-dynamics-365/",
@@ -128,7 +128,7 @@
     "category": "Integrations"
   },
   {
-    "title": "Show a sample Priority order list",
+    "title": "Priority: update an order status and download the record",
     "demo": "https://app.noca.ai/s/mXKu64U",
     "github": "https://github.com/diom-noca/priority-demo",
     "product": "https://noca.ai/integrations/priority/",
@@ -136,7 +136,7 @@
     "category": "Integrations"
   },
   {
-    "title": "Show a sample NetSuite order list",
+    "title": "NetSuite: update an order status and download the record",
     "demo": "https://app.noca.ai/s/NivN9x0",
     "github": "https://github.com/diom-noca/netsuite-demo",
     "product": "https://noca.ai/integrations/netsuite/",
@@ -144,7 +144,7 @@
     "category": "Integrations"
   },
   {
-    "title": "Show a sample SAP Business One order list",
+    "title": "SAP Business One: update an order status and download the record",
     "demo": "https://app.noca.ai/s/6Vkiwcs",
     "github": "https://github.com/diom-noca/sap-demo",
     "product": "https://noca.ai/integrations/sap-business-one/",
@@ -152,7 +152,7 @@
     "category": "Integrations"
   },
   {
-    "title": "Show a sample monday.com vendor board",
+    "title": "monday.com: update a board item and download the record",
     "demo": "https://app.noca.ai/s/oHF07o6",
     "github": "https://github.com/diom-noca/monday-demo",
     "product": "https://noca.ai/integrations/monday/",
@@ -160,7 +160,7 @@
     "category": "Integrations"
   },
   {
-    "title": "Build a fictional quote with discount approval",
+    "title": "Quote-to-cash: approve a discount and download the quote",
     "demo": "https://app.noca.ai/s/hi4lsM0",
     "github": "https://github.com/diom-noca/quote-to-cash-demo",
     "product": "https://noca.ai/solutions/quote-to-cash/",
@@ -168,7 +168,7 @@
     "category": "Solutions"
   },
   {
-    "title": "Build a fictional invoice with an approval status",
+    "title": "Invoice automation: approve an invoice and download the PDF",
     "demo": "https://app.noca.ai/s/KOILoEs",
     "github": "https://github.com/diom-noca/invoice-automation-demo",
     "product": "https://noca.ai/solutions/invoice-automation/",
@@ -176,7 +176,7 @@
     "category": "Solutions"
   },
   {
-    "title": "Build a fictional new-hire onboarding page",
+    "title": "Employee onboarding: approve a new hire and download the record",
     "demo": "https://app.noca.ai/s/LVQCwyy",
     "github": "https://github.com/diom-noca/employee-onboarding-demo",
     "product": "https://noca.ai/solutions/employee-onboarding/",
@@ -184,7 +184,7 @@
     "category": "Solutions"
   },
   {
-    "title": "Build a fictional vendor onboarding page",
+    "title": "Vendor onboarding: approve a supplier and download the record",
     "demo": "https://app.noca.ai/s/DObClgg",
     "github": "https://github.com/diom-noca/vendor-onboarding-demo",
     "product": "https://noca.ai/solutions/vendor-onboarding/",
@@ -192,7 +192,7 @@
     "category": "Solutions"
   },
   {
-    "title": "Build a fictional services agreement page",
+    "title": "Contract automation: review an agreement and download the PDF",
     "demo": "https://app.noca.ai/s/jHXPSUE",
     "github": "https://github.com/diom-noca/contract-automation-demo",
     "product": "https://noca.ai/solutions/contract-automation/",
@@ -200,7 +200,7 @@
     "category": "Solutions"
   },
   {
-    "title": "Build a fictional customer onboarding page",
+    "title": "Customer onboarding: complete welcome tasks and download the record",
     "demo": "https://app.noca.ai/s/7I2RnCL",
     "github": "https://github.com/diom-noca/customer-onboarding-demo",
     "product": "https://noca.ai/solutions/customer-onboarding/",
@@ -290,7 +290,7 @@
     "category": "Use cases"
   },
   {
-    "title": "Play a fictional support call and download the record",
+    "title": "AI voice agent: support call transcript and CRM record",
     "demo": "",
     "demo_label": "n/a",
     "github": "https://github.com/diom-noca/ai-voice-agent-demo",
