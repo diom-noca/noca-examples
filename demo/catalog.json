@@ -121,7 +121,7 @@
   },
   {
     "title": "Show a sample Dynamics 365 account list",
-    "demo": "",
+    "demo": "https://app.noca.ai/s/5oXXaE7",
     "github": "https://github.com/diom-noca/dynamics-365-demo",
     "product": "https://noca.ai/integrations/microsoft-dynamics-365/",
     "product_name": "Dynamics 365",
