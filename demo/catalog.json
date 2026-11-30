@@ -216,6 +216,14 @@
     "category": "Templates"
   },
   {
+    "title": "Purchase order template",
+    "demo": "https://app.noca.ai/s/yMUOEjn",
+    "github": "https://github.com/diom-noca/noca-templates",
+    "product": "https://noca.ai/templates/purchase-order-form/",
+    "product_name": "Purchase order form",
+    "category": "Templates"
+  },
+  {
     "title": "Connect Claude, ChatGPT and Grok to Noca",
     "demo": "",
     "github": "https://github.com/diom-noca/noca-mcp-server",

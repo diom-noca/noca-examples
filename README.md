@@ -101,6 +101,7 @@ The list is grouped by category.
 | Demo | Live app | Example page | GitHub | Product |
 |---|---|---|---|---|
 | Eight templates: invoice, purchase order, NDA, leave request, vendor onboarding, employee onboarding, expense report, sales quote | [Open](https://app.noca.ai/s/AyiKwzF) | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Templates](https://noca.ai/templates/) |
+| Purchase order template | [Open](https://app.noca.ai/s/yMUOEjn) | [Page](https://diom-noca.github.io/noca-templates/) | [noca-templates](https://github.com/diom-noca/noca-templates) | [Purchase order form](https://noca.ai/templates/purchase-order-form/) |
 
 ## How it works
 
@@ -118,7 +119,7 @@ Open the live app link in the table. Use the example page for the FAQ, or the Gi
 
 ### Which demos are listed?
 
-Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, and the MCP server package. The templates live link is the invoice page. The other template folders do not have a public view URL yet. The MCP server package has no public page.
+Document generation, app builder, vibe coding, internal tool builder, approval workflow, form builder, integration platform, workflow automation, the agent builder, the chatbot, e-signature, digital signature, monday.com, Salesforce, HubSpot, Zendesk, Dynamics 365, Priority, NetSuite, SAP Business One, eight templates, six solutions, and the MCP server package. The invoice and purchase order templates have public pages. The other template folders do not have a public view URL yet. The MCP server package has no public page.
 
 ### Why is there no build prompt?
 
