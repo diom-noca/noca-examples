@@ -385,7 +385,7 @@
   },
   {
     "title": "DocuSign: update an envelope status and download the record",
-    "demo": "",
+    "demo": "https://app.noca.ai/s/gixjeyS",
     "github": "https://github.com/diom-noca/docusign-demo",
     "product": "https://noca.ai/integrations/docusign/",
     "product_name": "DocuSign",
@@ -529,7 +529,7 @@
   },
   {
     "title": "OpenAI: update a request status and download the record",
-    "demo": "",
+    "demo": "https://app.noca.ai/s/0SjDhsc",
     "github": "https://github.com/diom-noca/openai-demo",
     "product": "https://noca.ai/integrations/openai/",
     "product_name": "OpenAI",
