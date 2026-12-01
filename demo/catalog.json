@@ -456,6 +456,86 @@
     "category": "Integrations"
   },
   {
+    "title": "Google Calendar: update an event status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/google-calendar-demo",
+    "product": "https://noca.ai/integrations/google-calendar/",
+    "product_name": "Google Calendar",
+    "category": "Integrations"
+  },
+  {
+    "title": "Google Docs: update a document status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/google-docs-demo",
+    "product": "https://noca.ai/integrations/google-docs/",
+    "product_name": "Google Docs",
+    "category": "Integrations"
+  },
+  {
+    "title": "Google Forms: update a response status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/google-forms-demo",
+    "product": "https://noca.ai/integrations/google-forms/",
+    "product_name": "Google Forms",
+    "category": "Integrations"
+  },
+  {
+    "title": "Google Meet: update a meeting status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/google-meet-demo",
+    "product": "https://noca.ai/integrations/google-meet/",
+    "product_name": "Google Meet",
+    "category": "Integrations"
+  },
+  {
+    "title": "Google Tasks: update a task status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/google-tasks-demo",
+    "product": "https://noca.ai/integrations/google-tasks/",
+    "product_name": "Google Tasks",
+    "category": "Integrations"
+  },
+  {
+    "title": "Google Vision: update a document status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/google-vision-demo",
+    "product": "https://noca.ai/integrations/google-vision/",
+    "product_name": "Google Vision",
+    "category": "Integrations"
+  },
+  {
+    "title": "Mailchimp: update a campaign status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/mailchimp-demo",
+    "product": "https://noca.ai/integrations/mailchimp/",
+    "product_name": "Mailchimp",
+    "category": "Integrations"
+  },
+  {
+    "title": "Microsoft Excel: update a row status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/microsoft-excel-demo",
+    "product": "https://noca.ai/integrations/microsoft-excel/",
+    "product_name": "Microsoft Excel",
+    "category": "Integrations"
+  },
+  {
+    "title": "Microsoft Word: update a document status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/microsoft-word-demo",
+    "product": "https://noca.ai/integrations/microsoft-word/",
+    "product_name": "Microsoft Word",
+    "category": "Integrations"
+  },
+  {
+    "title": "OpenAI: update a request status and download the record",
+    "demo": "",
+    "github": "https://github.com/diom-noca/openai-demo",
+    "product": "https://noca.ai/integrations/openai/",
+    "product_name": "OpenAI",
+    "category": "Integrations"
+  },
+  {
     "title": "Shopify: update an order status and download the record",
     "demo": "",
     "github": "https://github.com/diom-noca/shopify-demo",
