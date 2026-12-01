@@ -289,7 +289,7 @@
   },
   {
     "title": "PostgreSQL: update a row status and download the record",
-    "demo": "",
+    "demo": "https://app.noca.ai/s/MEZFqnP",
     "github": "https://github.com/diom-noca/postgresql-demo",
     "product": "https://noca.ai/integrations/postgresql/",
     "product_name": "PostgreSQL",
